@@ -1,0 +1,669 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Electric Americas · De Alaska a Patagonia</title>
+<meta name="claude:search" content="Landing page de una serie documental sobre un viaje en autos eléctricos de Alaska a Patagonia. Muestra el tráiler, los números del viaje, los protagonistas, la ruta, el estado de la postproducción y un formulario para pedir acceso al episodio piloto. Estilo cinematográfico oscuro con fotos de paisajes y verde eléctrico, en español e inglés.">
+<meta name="description" content="Electric Americas: tres amigos cruzan las Américas en autos eléctricos, de Alaska a Patagonia. Serie documental de 10 episodios.">
+<meta property="og:title" content="Electric Americas · De Alaska a Patagonia">
+<meta property="og:description" content="Serie documental: 34.000 km en autos eléctricos, 14 países, 86 entrevistas.">
+<meta property="og:image" content="img/desierto.jpg">
+<link rel="icon" href="img/isotipo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&display=swap" rel="stylesheet">
+<style>
+/* VOICE: cinematográfico, aventura con propósito, pocas palabras y grandes imágenes
+   IDEA: la página se comporta como un cartel de cine y una hoja de ruta de carga
+   PICTURE: la foto del desierto con los dos Tesla, a pantalla completa
+   COLOUR and TYPE: noche verde-petróleo, verde eléctrico del logo, arena del desierto · Outfit
+   LAYOUT: bandas a todo el ancho, una idea por banda, todo apila en el teléfono */
+:root{color-scheme:dark;--bg:#0a1416;--bg2:#0f1f22;--ink:#f2efe9;--soft:#a9b6b5;--volt:#2ee59d;--sand:#e8d9c4;--line:rgba(255,255,255,.12)}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:300 17px/1.6 Outfit,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-weight:800;line-height:1.05;text-wrap:balance;margin:0}
+h2{font-size:clamp(32px,5vw,52px)}
+a{color:inherit}
+.band{padding:clamp(56px,8vw,112px) max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+.btn{display:inline-flex;align-items:center;gap:10px;min-height:48px;padding:0 22px;border-radius:999px;font:600 16px Outfit,sans-serif;border:1.5px solid var(--ink);background:none;color:var(--ink);cursor:pointer;text-decoration:none}
+.btn.volt{background:var(--volt);border-color:var(--volt);color:#06201a}
+.btn:focus-visible,input:focus-visible,textarea:focus-visible{outline:3px solid var(--volt);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.nav{position:fixed;inset:0 0 auto;z-index:20;display:flex;justify-content:space-between;align-items:center;padding:14px max(5vw,16px);background:linear-gradient(rgba(10,20,22,.85),rgba(10,20,22,0))}
+.nav img{height:34px}
+.nav nav{display:flex;gap:22px;align-items:center;font-size:15px}
+.nav nav a{text-decoration:none;opacity:.85}
+.nav nav a:hover{opacity:1;color:var(--volt)}
+.lang{border:1px solid var(--line);border-radius:999px;display:flex;overflow:hidden}
+.lang button{background:none;border:0;color:var(--soft);font:600 13px Outfit,system-ui,sans-serif;padding:8px 12px;cursor:pointer;min-height:36px}
+.lang button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+@media(max-width:760px){.nav nav a{display:none}}
+</style>
+<header class="nav">
+  <a href="#top" aria-label="Electric Americas"><img src="img/logo-blanco.png" alt="Electric Americas"></a>
+  <nav>
+    <a href="#serie" data-es="La serie" data-en="The series">La serie</a>
+    <a href="#equipo" data-es="Protagonistas" data-en="Cast">Protagonistas</a>
+    <a href="#ruta" data-es="La ruta" data-en="The route">La ruta</a>
+    <a href="#estado" data-es="Estado" data-en="Status">Estado</a>
+    <a href="#galeria" data-es="Galería" data-en="Gallery">Galería</a>
+    <a href="#piloto" data-es="Piloto" data-en="Pilot">Piloto</a>
+    <div class="lang" role="group" aria-label="Idioma">
+      <button type="button" data-lang="es" aria-pressed="true">ES</button>
+      <button type="button" data-lang="en" aria-pressed="false">EN</button>
+    </div>
+  </nav>
+</header>
+
+<style>
+.hero{position:relative;min-height:100svh;display:flex;align-items:flex-end;background:#0a1416 url(img/desierto.jpg) 30% 62%/cover no-repeat}
+.hero-bg{position:absolute;inset:0;overflow:hidden}
+.hero-bg i{position:absolute;inset:-2%;background-size:cover;opacity:0;transition:opacity 1.6s ease;will-change:transform,opacity}
+.hero-bg i.on{opacity:1;animation:kb 9s ease-out forwards}
+@keyframes kb{from{transform:scale(1.12)}to{transform:scale(1)}}
+.hero-cap{position:absolute;right:max(5vw,16px);bottom:clamp(48px,8vh,96px);z-index:2;display:flex;align-items:center;gap:12px;color:var(--sand);font-size:14px}
+.hero-dots{display:flex;gap:6px}
+.hero-dots button{width:26px;height:4px;border-radius:2px;border:0;padding:0;background:rgba(255,255,255,.3);cursor:pointer}
+.hero-dots button.on{background:var(--volt)}
+@media(max-width:820px){.hero-cap{display:none}}
+@media(prefers-reduced-motion:reduce){.hero-bg i.on{animation:none}}
+.hero::after{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(90deg,rgba(10,20,22,.85) 0%,rgba(10,20,22,.45) 45%,rgba(10,20,22,.05) 75%),linear-gradient(180deg,rgba(10,20,22,.35) 0%,transparent 30%,rgba(10,20,22,.85) 100%)}
+.hero .wrap{position:relative;z-index:2;width:100%;padding:0 max(5vw,16px) clamp(48px,8vh,96px)}
+.kicker{color:var(--volt);font-weight:600;font-size:15px;margin:0 0 14px}
+.hero h1{font-size:clamp(40px,5.6vw,78px);max-width:13ch;line-height:1.02}
+.hero p.lead{font-size:clamp(17px,2vw,21px);max-width:46ch;margin:18px 0 28px;color:var(--sand)}
+.cta{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+.play{width:64px;height:64px;border-radius:50%;background:var(--volt);display:grid;place-items:center;border:0;cursor:pointer;box-shadow:0 0 0 0 rgba(46,229,157,.6);animation:pulse 2.4s infinite}
+.play svg{margin-left:4px}
+@keyframes pulse{70%{box-shadow:0 0 0 18px rgba(46,229,157,0)}100%{box-shadow:0 0 0 0 rgba(46,229,157,0)}}
+</style>
+<section class="hero" id="top">
+  <div class="wrap">
+    <p class="kicker" data-es="Serie documental · 10 episodios · Empowering sustainability through sports" data-en="Documentary series · 10 episodes · Empowering sustainability through sports">Serie documental · 10 episodios · Empowering sustainability through sports</p>
+    <h1 data-es="De Alaska a Patagonia en autos eléctricos" data-en="From Alaska to Patagonia in electric cars">De Alaska a Patagonia en autos eléctricos</h1>
+    <p class="lead" data-es="Tres amigos, dos Tesla y un continente entero. La primera vez que autos eléctricos de serie unen el extremo norte de América con el extremo sur." data-en="Three friends, two Teslas and a whole continent. The first time production electric cars link the top of North America to the tip of South America.">Tres amigos, dos Tesla y un continente entero. La primera vez que autos eléctricos de serie unen el extremo norte de América con el extremo sur.</p>
+    <div class="cta">
+      <button class="play" type="button" data-video="trailer" aria-label="Ver el tráiler"><svg width="22" height="24" viewBox="0 0 22 24"><path d="M0 0l22 12L0 24z" fill="#06201a"/></svg></button>
+      <button class="btn" type="button" data-video="trailer" data-es="Ver el tráiler" data-en="Watch the trailer">Ver el tráiler</button>
+      <button class="btn" type="button" data-video="extended" data-es="Tráiler extendido" data-en="Extended trailer">Tráiler extendido</button>
+    </div>
+  </div>
+</section>
+
+<style>
+.stats{background:var(--bg2);border-block:1px solid var(--line)}
+.stats ul{list-style:none;margin:0 auto;padding:0;max-width:1240px;display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:24px 32px}
+.stats li{border-left:2px solid var(--volt);padding-left:14px}
+.stats b{display:block;font-size:clamp(30px,4vw,48px);font-weight:800;color:var(--volt);line-height:1}
+.stats span{font-size:15px;color:var(--soft)}
+@media(max-width:900px){.stats ul{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:520px){.stats ul{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style>
+<section class="band stats" aria-label="El viaje en números">
+  <ul>
+    <li><b>34.000</b><span data-es="kilómetros recorridos" data-en="kilometres driven">kilómetros recorridos</span></li>
+    <li><b>14</b><span data-es="países" data-en="countries">países</span></li>
+    <li><b>402</b><span data-es="puntos de carga" data-en="charging stops">puntos de carga</span></li>
+    <li><b>86</b><span data-es="entrevistas" data-en="interviews">entrevistas</span></li>
+    <li><b>8</b><span data-es="meses de viaje" data-en="months on the road">meses de viaje</span></li>
+    <li><b>2</b><span data-es="Tesla: Model 3 y Model X" data-en="Teslas: Model 3 and Model X">Tesla: Model 3 y Model X</span></li>
+  </ul>
+</section>
+
+<style>
+.bk{padding:clamp(48px,6vw,88px) 0;background:var(--bg)}
+.bk-head{display:flex;justify-content:space-between;align-items:end;gap:16px;padding:0 max(5vw,16px);max-width:1240px;margin:0 auto 22px}
+.bk-head p{margin:6px 0 0;color:var(--soft)}
+.bk-nav{display:flex;gap:8px}
+.bk-nav button{width:48px;height:48px;border-radius:50%;border:1px solid var(--line);background:none;color:var(--ink);font-size:20px;cursor:pointer}
+.bk-nav button:hover{border-color:var(--volt);color:var(--volt)}
+.track{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;padding:0 max(5vw,16px);scrollbar-width:none;scroll-behavior:smooth}
+.track::-webkit-scrollbar{display:none}
+.sl{flex:0 0 auto;height:clamp(240px,34vw,460px);width:auto;margin:0;border-radius:14px;overflow:hidden;scroll-snap-align:start;min-width:0}
+.sl img{width:100%;height:100%;object-fit:cover;display:block}
+</style>
+<section class="bk" id="backstage" aria-label="Media y backstage">
+  <div class="bk-head">
+    <div><h2 data-es="Media y backstage" data-en="Media and backstage">Media y backstage</h2><p data-es="Lo que se ve en la serie y cómo se filmó: 8 meses de ruta con cámaras, drones y dos autos eléctricos." data-en="What you see in the series and how it was shot: 8 months on the road with cameras, drones and two electric cars.">Lo que se ve en la serie y cómo se filmó: 8 meses de ruta con cámaras, drones y dos autos eléctricos.</p></div>
+    <div class="bk-nav"><button type="button" id="bk-prev" aria-label="Anterior">←</button><button type="button" id="bk-next" aria-label="Siguiente">→</button></div>
+  </div>
+  <div class="track" id="track" tabindex="0">
+      <figure class="sl" style="aspect-ratio:1400/933"><img src="img/mb-01.jpg" alt="El equipo con los dos Tesla frente a los glaciares de Alaska" loading="lazy"></figure>
+      <figure class="sl" style="aspect-ratio:1400/788"><img src="img/ruta.jpg" alt="Un Tesla en una ruta entre árboles" loading="lazy"></figure>
+      <figure class="sl" style="aspect-ratio:1400/933"><img src="img/mb-04.jpg" alt="Detrás de cámara: entrevista en una cabaña frente al mar" loading="lazy"></figure>
+      <figure class="sl" style="aspect-ratio:1400/788"><img src="img/mb-29.jpg" alt="Los dos Tesla frente a una playa de la costa peruana" loading="lazy"></figure>
+      <figure class="sl" style="aspect-ratio:1400/933"><img src="img/mb-10.jpg" alt="Kitesurf frente a una isla en un lago de la Patagonia" loading="lazy"></figure>
+      <figure class="sl" style="aspect-ratio:934/1400"><img src="img/mb-02.jpg" alt="Filmando desde un velero entre montañas nevadas en Alaska" loading="lazy"></figure>
+      <figure class="sl" style="aspect-ratio:1400/933"><img src="img/polvo.jpg" alt="Un Tesla levanta polvo en el altiplano" loading="lazy"></figure>
+      <figure class="sl" style="aspect-ratio:1400/786"><img src="img/mb-05.jpg" alt="Los dos autos en el desierto de altura, visto desde un drone" loading="lazy"></figure>
+      <figure class="sl" style="aspect-ratio:1400/933"><img src="img/mb-20.jpg" alt="Detrás de cámara: entrevista en una terraza frente al mar en Baja California" loading="lazy"></figure>
+      <figure class="sl" style="aspect-ratio:1400/933"><img src="img/mb-03.jpg" alt="Un oso en la ruta frente al Model X" loading="lazy"></figure>
+      <figure class="sl" style="aspect-ratio:933/1400"><img src="img/mb-12.jpg" alt="Con el trípode al hombro después de filmar en el agua" loading="lazy"></figure>
+      <figure class="sl" style="aspect-ratio:1400/933"><img src="img/parapente.jpg" alt="Parapente frente a una montaña nevada" loading="lazy"></figure>
+      <figure class="sl" style="aspect-ratio:1400/933"><img src="img/mb-11.jpg" alt="Stand up paddle frente a un iceberg en Alaska" loading="lazy"></figure>
+      <figure class="sl" style="aspect-ratio:1400/933"><img src="img/mb-24.jpg" alt="Detrás de cámara: entrevista al amanecer en una playa de Baja" loading="lazy"></figure>
+      <figure class="sl" style="aspect-ratio:1400/934"><img src="img/mb-06.jpg" alt="Volando el drone FPV en el valle de Cocora" loading="lazy"></figure>
+      <figure class="sl" style="aspect-ratio:1050/1400"><img src="img/mb-26.jpg" alt="Oli y Tuti en una playa de arena negra en Costa Rica" loading="lazy"></figure>
+      <figure class="sl" style="aspect-ratio:725/484"><img src="img/wing.jpg" alt="Wingfoil en un lago con niebla" loading="lazy"></figure>
+      <figure class="sl" style="aspect-ratio:1400/933"><img src="img/mb-07.jpg" alt="Surf en una ola tubular" loading="lazy"></figure>
+      <figure class="sl" style="aspect-ratio:1017/1400"><img src="img/mb-21.jpg" alt="Preparando las cámaras para una entrevista en Baja California" loading="lazy"></figure>
+      <figure class="sl" style="aspect-ratio:1400/933"><img src="img/mb-16.jpg" alt="Los dos Tesla en una ruta de Alaska con un volcán nevado al fondo" loading="lazy"></figure>
+      <figure class="sl" style="aspect-ratio:1400/786"><img src="img/mb-31.jpg" alt="Dunas y el oasis de Huacachina desde el drone" loading="lazy"></figure>
+      <figure class="sl" style="aspect-ratio:1400/933"><img src="img/mb-08.jpg" alt="Detrás de cámara: entrevista a un pescador en la playa" loading="lazy"></figure>
+      <figure class="sl" style="aspect-ratio:1400/934"><img src="img/mb-34.jpg" alt="El equipo con los dos Tesla frente a un taller mecánico en Perú" loading="lazy"></figure>
+      <figure class="sl" style="aspect-ratio:1400/1050"><img src="img/mb-23.jpg" alt="Fotografiando delfines desde la proa de una lancha" loading="lazy"></figure>
+      <figure class="sl" style="aspect-ratio:933/1400"><img src="img/mb-13.jpg" alt="Retrato de una de las comunidades que conocimos en el camino" loading="lazy"></figure>
+      <figure class="sl" style="aspect-ratio:1400/933"><img src="img/mb-14.jpg" alt="Las familias se suman al viaje en Baja California" loading="lazy"></figure>
+      <figure class="sl" style="aspect-ratio:1400/933"><img src="img/mb-22.jpg" alt="Con auriculares durante el rodaje en Baja California" loading="lazy"></figure>
+      <figure class="sl" style="aspect-ratio:544/363"><img src="img/tortuga.jpg" alt="Buceo con una tortuga marina" loading="lazy"></figure>
+      <figure class="sl" style="aspect-ratio:1400/933"><img src="img/mb-18.jpg" alt="En el altiplano, frente a una laguna" loading="lazy"></figure>
+      <figure class="sl" style="aspect-ratio:1400/786"><img src="img/mb-32.jpg" alt="Ruta entre el desierto y el Pacífico en Perú" loading="lazy"></figure>
+      <figure class="sl" style="aspect-ratio:933/1400"><img src="img/mb-25.jpg" alt="Filmando con gimbal en la selva de Costa Rica" loading="lazy"></figure>
+      <figure class="sl" style="aspect-ratio:1400/934"><img src="img/mb-09.jpg" alt="El equipo junto al Model X en el valle de Cocora" loading="lazy"></figure>
+      <figure class="sl" style="aspect-ratio:1400/933"><img src="img/mb-33.jpg" alt="El Model X junto a un micro en un pueblo del desierto peruano" loading="lazy"></figure>
+      <figure class="sl" style="aspect-ratio:1400/1050"><img src="img/mb-15.jpg" alt="Filmando bajo el agua entre corales" loading="lazy"></figure>
+      <figure class="sl" style="aspect-ratio:470/705"><img src="img/carga.jpg" alt="Cargando junto a un lago" loading="lazy"></figure>
+      <figure class="sl" style="aspect-ratio:1050/1400"><img src="img/mb-17.jpg" alt="Kitesurf en un lago de la Patagonia" loading="lazy"></figure>
+      <figure class="sl" style="aspect-ratio:933/1400"><img src="img/mb-19.jpg" alt="Caminando por la orilla con la cámara acuática en Costa Rica" loading="lazy"></figure>
+      <figure class="sl" style="aspect-ratio:1400/788"><img src="img/mb-27.jpg" alt="Un Tesla por una ruta de curvas entre cerros en Perú" loading="lazy"></figure>
+      <figure class="sl" style="aspect-ratio:1400/861"><img src="img/mb-28.jpg" alt="Vista cenital de un Tesla en un camino de tierra en Perú" loading="lazy"></figure>
+      <figure class="sl" style="aspect-ratio:1400/933"><img src="img/mb-30.jpg" alt="Laguna de altura en los Andes peruanos" loading="lazy"></figure>
+  </div>
+</section>
+
+<style>
+.serie .wrap{display:grid;grid-template-columns:1.1fr 1fr;gap:clamp(32px,5vw,72px);align-items:center}
+.serie p{color:var(--sand);max-width:60ch}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}
+.tags li{list-style:none;border:1px solid var(--line);border-radius:999px;padding:6px 14px;font-size:15px}
+.tags{padding:0}
+.logline{margin:26px 0 22px;padding:4px 0 4px 20px;border-left:3px solid var(--volt);font-size:clamp(24px,2.8vw,34px);font-weight:700;line-height:1.2;color:var(--ink)}
+.mosaic{display:grid;grid-template-columns:1fr 1fr;grid-template-rows:1fr 1fr;gap:10px;aspect-ratio:1/1}
+.mz{position:relative;border-radius:16px;overflow:hidden;background:var(--bg2)}
+.mz.a{grid-row:1/3}
+.mz img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transform:scale(1.06);transition:opacity 1.2s ease,transform 6s ease-out}
+.mz img.on{opacity:1;transform:scale(1)}
+@media(max-width:820px){.serie .wrap{grid-template-columns:1fr}.mosaic{aspect-ratio:4/3}}
+</style>
+<section class="band serie" id="serie">
+  <div class="wrap">
+    <div>
+      <h2 data-es="Una aventura con propósito" data-en="An adventure with a purpose">Una aventura con propósito</h2>
+      <p data-es="Electric Americas es una serie documental de 10 episodios de unos 30 minutos. Cruzamos las Américas para demostrar que el presente ya es eléctrico: de los hielos de Alaska a la Patagonia, por desiertos, selvas y montañas, con deportes extremos y encuentros con personas que están cambiando el mundo hacia uno más positivo y sustentable." data-en="Electric Americas is a 10-episode documentary series of about 30 minutes each. We crossed the Americas to show that the present is already electric: from the ice of Alaska to Patagonia, through deserts, jungles and mountains, with extreme sports and encounters with people who are changing the world into a more positive, sustainable place.">Electric Americas es una serie documental de 10 episodios de unos 30 minutos. Cruzamos las Américas para demostrar que el presente ya es eléctrico: de los hielos de Alaska a la Patagonia, por desiertos, selvas y montañas, con deportes extremos y encuentros con personas que están cambiando el mundo hacia uno más positivo y sustentable.</p>
+      <p data-es="No es una serie sobre autos. Es sobre un estilo de vida activo, curioso y alineado con el planeta. Queremos contagiar en el buen sentido: dar el ejemplo y abrirle la cabeza a la gente para que salga a viajar, se inspire y vuelva a estar en contacto con la naturaleza." data-en="It is not a series about cars. It is about an active, curious lifestyle in tune with the planet. We want to be contagious in the best sense: to lead by example and open people's minds so they go out and travel, get inspired and reconnect with nature.">No es una serie sobre autos. Es sobre un estilo de vida activo, curioso y alineado con el planeta. Queremos contagiar en el buen sentido: dar el ejemplo y abrirle la cabeza a la gente para que salga a viajar, se inspire y vuelva a estar en contacto con la naturaleza.</p>
+      <blockquote class="logline"><span data-es="No podemos cuidar lo que no conocemos." data-en="We can't protect what we don't know.">No podemos cuidar lo que no conocemos.</span></blockquote>
+      <p data-es="Por eso la serie da a conocer todas las Américas y busca generar una conciencia sana del planeta y de nuestra relación con los elementos." data-en="That is why the series reveals the whole of the Americas and seeks to build a healthy awareness of the planet and of our relationship with the elements.">Por eso la serie da a conocer todas las Américas y busca generar una conciencia sana del planeta y de nuestra relación con los elementos.</p>
+      <ul class="tags">
+        <li data-es="Drama" data-en="Drama">Drama</li>
+        <li data-es="Aventura" data-en="Adventure">Aventura</li>
+        <li data-es="Sustentabilidad" data-en="Sustainability">Sustentabilidad</li>
+        <li data-es="Deporte extremo" data-en="Extreme sports">Deporte extremo</li>
+      </ul>
+    </div>
+    <div class="mosaic" id="mosaic"><div class="mz a"><img src="img/mb-26.jpg" alt="Oli y Tuti en una playa de arena negra en Costa Rica" class="on"><img src="img/mb-25.jpg" alt="Filmando con gimbal en la selva de Costa Rica" loading="lazy"><img src="img/mb-17.jpg" alt="Kitesurf en un lago de la Patagonia" loading="lazy"><img src="img/mb-02.jpg" alt="Filmando desde un velero entre montañas nevadas en Alaska" loading="lazy"><img src="img/mb-19.jpg" alt="Caminando por la orilla con la cámara acuática en Costa Rica" loading="lazy"><img src="img/mb-12.jpg" alt="Con el trípode al hombro después de filmar en el agua" loading="lazy"><img src="img/mb-21.jpg" alt="Preparando las cámaras para una entrevista en Baja California" loading="lazy"><img src="img/mb-13.jpg" alt="Retrato de una de las comunidades que conocimos en el camino" loading="lazy"></div><div class="mz b"><img src="img/mb-04.jpg" alt="Detrás de cámara: entrevista en una cabaña frente al mar" class="on"><img src="img/mb-14.jpg" alt="Las familias se suman al viaje en Baja California" loading="lazy"><img src="img/mb-20.jpg" alt="Detrás de cámara: entrevista en una terraza frente al mar en Baja California" loading="lazy"><img src="img/mb-08.jpg" alt="Detrás de cámara: entrevista a un pescador en la playa" loading="lazy"><img src="img/mb-24.jpg" alt="Detrás de cámara: entrevista al amanecer en una playa de Baja" loading="lazy"><img src="img/mb-22.jpg" alt="Con auriculares durante el rodaje en Baja California" loading="lazy"><img src="img/mb-29.jpg" alt="Los dos Tesla frente a una playa de la costa peruana" loading="lazy"><img src="img/mb-34.jpg" alt="El equipo con los dos Tesla frente a un taller mecánico en Perú" loading="lazy"></div><div class="mz c"><img src="img/mb-09.jpg" alt="El equipo junto al Model X en el valle de Cocora" class="on"><img src="img/mb-23.jpg" alt="Fotografiando delfines desde la proa de una lancha" loading="lazy"><img src="img/mb-15.jpg" alt="Filmando bajo el agua entre corales" loading="lazy"><img src="img/mb-06.jpg" alt="Volando el drone FPV en el valle de Cocora" loading="lazy"><img src="img/mb-03.jpg" alt="Un oso en la ruta frente al Model X" loading="lazy"><img src="img/mb-11.jpg" alt="Stand up paddle frente a un iceberg en Alaska" loading="lazy"><img src="img/mb-33.jpg" alt="El Model X junto a un micro en un pueblo del desierto peruano" loading="lazy"><img src="img/mb-28.jpg" alt="Vista cenital de un Tesla en un camino de tierra en Perú" loading="lazy"></div></div>
+  </div>
+</section>
+
+<style>
+.equipo h2{max-width:20ch}
+.cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;margin-top:36px}
+.card{position:relative;margin:0;border-radius:18px;overflow:hidden;aspect-ratio:3/4;background:#13221f}
+.card img{width:100%;height:100%;object-fit:cover;display:block;filter:grayscale(.6) contrast(1.05);transform:scale(1.02);transition:filter .5s,transform .6s}
+.card:hover img,.card:focus-within img{filter:none;transform:scale(1.06)}
+.card figcaption{position:absolute;inset:auto 0 0;padding:70px 22px 22px;background:linear-gradient(transparent,rgba(6,20,18,.85));transition:padding .45s ease}
+.card small{display:block;color:var(--volt);font:600 13px Outfit,system-ui,sans-serif;letter-spacing:.08em;text-transform:uppercase;margin-bottom:2px}
+.card .desc{margin:0;max-height:0;opacity:0;overflow:hidden;color:var(--sand);font-size:15px;line-height:1.45;transition:max-height .5s ease,opacity .4s ease,margin .45s ease}
+.card:hover figcaption,.card:focus-within figcaption{background:linear-gradient(transparent,rgba(6,20,18,.95) 35%);padding-top:110px}
+.card:hover .desc,.card:focus-within .desc{max-height:160px;opacity:1;margin:0 0 14px}
+@media(hover:none){.card .desc{max-height:160px;opacity:1;margin:0 0 12px}}
+.card b{display:block;font-size:24px;font-weight:600}
+.card span{color:var(--sand);font-size:15px}
+.card:hover b{color:var(--volt)}
+
+.entrevistados{margin-top:22px;padding:18px 20px;border:1px dashed rgba(46,229,157,.5);border-radius:14px;color:var(--sand)}
+.entrevistados b{color:var(--volt);font-size:22px}
+@media(max-width:820px){.cards{grid-template-columns:1fr 1fr}.cards .card:last-child{grid-column:span 2;aspect-ratio:16/11}}
+@media(max-width:520px){.cards{grid-template-columns:1fr}.cards .card:last-child{grid-column:auto;aspect-ratio:4/5}}
+</style>
+<section class="band equipo" id="equipo">
+  <div class="wrap">
+    <h2 data-es="Los protagonistas de la aventura" data-en="The adventure's protagonists">Los protagonistas de la aventura</h2>
+    <div class="cards">
+      <figure class="card" tabindex="0"><img src="img/martin.jpg" alt="Martín “El Cana” sonriendo frente a un glaciar"><figcaption><p class="desc" data-es="El que encontraba cómo cargar donde nadie creía que se podía: planes de carga inexplicables en los lugares más remotos. Loco de la aventura y del parapente." data-en="The one who found a way to charge where no one thought it was possible: unlikely charging plans in the most remote places. Hooked on adventure and paragliding.">El que encontraba cómo cargar donde nadie creía que se podía: planes de carga inexplicables en los lugares más remotos. Loco de la aventura y del parapente.</p><small data-es="Ingeniero mecánico" data-en="Mechanical engineer">Ingeniero mecánico</small><b>Martín “El Cana”</b></figcaption></figure>
+      <figure class="card" tabindex="0"><img src="img/oliver.jpg" alt="Oliver “Oli”, con una cámara en un gimbal frente al mar"><figcaption><p class="desc" data-es="El que hace posible que el mundo se entere de esta aventura. Detrás de cada plano de la serie, y arriba del kite cuando sopla." data-en="The one who makes sure the world gets to see this adventure. Behind every shot of the series, and on the kite when the wind blows.">El que hace posible que el mundo se entere de esta aventura. Detrás de cada plano de la serie, y arriba del kite cuando sopla.</p><small data-es="Director y productor" data-en="Director and producer">Director y productor</small><b>Oliver “Oli”</b></figcaption></figure>
+      <figure class="card" tabindex="0"><img src="img/tuti.jpg" alt="María Jesús “Tuti” en la nieve de Alaska"><figcaption><p class="desc" data-es="La que le dio al viaje un propósito más profundo: lleva toda la narrativa ambiental de la serie, con años de experiencia en sostenibilidad a nivel mundial. También vuela con el kite." data-en="The one who gave the journey a deeper purpose: she carries the series' environmental narrative, backed by years of global sustainability work. She kitesurfs too.">La que le dio al viaje un propósito más profundo: lleva toda la narrativa ambiental de la serie, con años de experiencia en sostenibilidad a nivel mundial. También vuela con el kite.</p><small data-es="Consultora ambiental" data-en="Environmental consultant">Consultora ambiental</small><b>María Jesús “Tuti”</b></figcaption></figure>
+    </div>
+    <p class="entrevistados"><b data-es="Y más de 80 personas" data-en="And more than 80 people">Y más de 80 personas</b><br><span data-es="Las que entrevistamos en el camino también son protagonistas: emprendedores, científicos, comunidades y deportistas que están cambiando el mundo hacia uno más positivo y sustentable." data-en="The people we interviewed along the way are protagonists too: entrepreneurs, scientists, communities and athletes changing the world into a more positive, sustainable place.">Las que entrevistamos en el camino también son protagonistas: emprendedores, científicos, comunidades y deportistas que están cambiando el mundo hacia uno más positivo y sustentable.</span></p>
+  </div>
+</section>
+
+<style>
+.voces{background:var(--bg);overflow:hidden}
+.voces .wrap{display:flex;justify-content:space-between;align-items:end;gap:24px;flex-wrap:wrap}
+.voces h2{max-width:16ch}
+.voces p.sub{color:var(--sand);max-width:52ch;margin:0}
+.vrow{display:flex;gap:14px;width:max-content;margin-top:18px}
+.vrow.a{animation:vmar 70s linear infinite;margin-top:40px}
+.vrow.b{animation:vmar 80s linear infinite reverse}
+.voces:hover .vrow{animation-play-state:paused}
+@keyframes vmar{to{transform:translateX(-50%)}}
+.vz{position:relative;margin:0;width:clamp(170px,17vw,240px);aspect-ratio:4/5;border-radius:14px;overflow:hidden;flex:0 0 auto}
+.vz img{width:100%;height:100%;object-fit:cover;display:block;filter:grayscale(1) contrast(1.05);transition:filter .5s,transform .6s}
+.vz:hover img{filter:none;transform:scale(1.05)}
+.vz figcaption{position:absolute;left:10px;bottom:10px;background:rgba(10,20,22,.75);color:var(--ink);font-size:13px;font-weight:600;border-radius:999px;padding:4px 10px;backdrop-filter:blur(4px)}
+.vz:hover figcaption{background:var(--volt);color:#06201a}
+@media(prefers-reduced-motion:reduce){.vrow{animation:none!important;flex-wrap:wrap;width:auto;padding:0 max(5vw,16px)}}
+</style>
+<section class="band voces" id="voces" aria-label="Las personas que entrevistamos">
+  <div class="wrap">
+    <h2 data-es="Más de 80 voces de todo el continente" data-en="More than 80 voices from across the continent">Más de 80 voces de todo el continente</h2>
+    <p class="sub" data-es="Surfistas, campesinos, científicos, comunidades indígenas, emprendedores y autoridades. Personas que están cambiando el mundo hacia uno más positivo y sustentable." data-en="Surfers, farmers, scientists, indigenous communities, entrepreneurs and officials. People who are changing the world into a more positive, sustainable place.">Surfistas, campesinos, científicos, comunidades indígenas, emprendedores y autoridades. Personas que están cambiando el mundo hacia uno más positivo y sustentable.</p>
+  </div>
+  <div class="vrow a" aria-hidden="false"><figure class="vz"><img src="img/voces-02.jpg" alt="Persona entrevistada en Colombia" loading="lazy"></figure><figure class="vz"><img src="img/voces-10.jpg" alt="Persona entrevistada en El Salvador" loading="lazy"></figure><figure class="vz"><img src="img/voces-19.jpg" alt="Persona entrevistada en Estados Unidos" loading="lazy"></figure><figure class="vz"><img src="img/voces-13.jpg" alt="Persona entrevistada en México" loading="lazy"></figure><figure class="vz"><img src="img/voces-08.jpg" alt="Persona entrevistada en Ecuador" loading="lazy"></figure><figure class="vz"><img src="img/voces-05.jpg" alt="Persona entrevistada en Costa Rica" loading="lazy"></figure><figure class="vz"><img src="img/voces-01.jpg" alt="Persona entrevistada en Canadá" loading="lazy"></figure><figure class="vz"><img src="img/voces-15.jpg" alt="Persona entrevistada en Panamá" loading="lazy"></figure><figure class="vz"><img src="img/voces-11.jpg" alt="Persona entrevistada en El Salvador" loading="lazy"></figure><figure class="vz"><img src="img/voces-20.jpg" alt="Persona entrevistada en Estados Unidos" loading="lazy"></figure><figure class="vz"><img src="img/voces-03.jpg" alt="Persona entrevistada en Colombia" loading="lazy"></figure><figure class="vz"><img src="img/voces-02.jpg" alt="Persona entrevistada en Colombia" loading="lazy" aria-hidden="true"></figure><figure class="vz"><img src="img/voces-10.jpg" alt="Persona entrevistada en El Salvador" loading="lazy" aria-hidden="true"></figure><figure class="vz"><img src="img/voces-19.jpg" alt="Persona entrevistada en Estados Unidos" loading="lazy" aria-hidden="true"></figure><figure class="vz"><img src="img/voces-13.jpg" alt="Persona entrevistada en México" loading="lazy" aria-hidden="true"></figure><figure class="vz"><img src="img/voces-08.jpg" alt="Persona entrevistada en Ecuador" loading="lazy" aria-hidden="true"></figure><figure class="vz"><img src="img/voces-05.jpg" alt="Persona entrevistada en Costa Rica" loading="lazy" aria-hidden="true"></figure><figure class="vz"><img src="img/voces-01.jpg" alt="Persona entrevistada en Canadá" loading="lazy" aria-hidden="true"></figure><figure class="vz"><img src="img/voces-15.jpg" alt="Persona entrevistada en Panamá" loading="lazy" aria-hidden="true"></figure><figure class="vz"><img src="img/voces-11.jpg" alt="Persona entrevistada en El Salvador" loading="lazy" aria-hidden="true"></figure><figure class="vz"><img src="img/voces-20.jpg" alt="Persona entrevistada en Estados Unidos" loading="lazy" aria-hidden="true"></figure><figure class="vz"><img src="img/voces-03.jpg" alt="Persona entrevistada en Colombia" loading="lazy" aria-hidden="true"></figure></div>
+  <div class="vrow b"><figure class="vz"><img src="img/voces-17.jpg" alt="Persona entrevistada en Perú" loading="lazy"></figure><figure class="vz"><img src="img/voces-07.jpg" alt="Persona entrevistada en Costa Rica" loading="lazy"></figure><figure class="vz"><img src="img/voces-22.jpg" alt="Persona entrevistada en Canadá" loading="lazy"></figure><figure class="vz"><img src="img/voces-12.jpg" alt="Persona entrevistada en Guatemala" loading="lazy"></figure><figure class="vz"><img src="img/voces-06.jpg" alt="Persona entrevistada en Costa Rica" loading="lazy"></figure><figure class="vz"><img src="img/voces-16.jpg" alt="Persona entrevistada en Perú" loading="lazy"></figure><figure class="vz"><img src="img/voces-09.jpg" alt="Persona entrevistada en Ecuador" loading="lazy"></figure><figure class="vz"><img src="img/voces-18.jpg" alt="Persona entrevistada en Perú" loading="lazy"></figure><figure class="vz"><img src="img/voces-14.jpg" alt="Persona entrevistada en México" loading="lazy"></figure><figure class="vz"><img src="img/voces-04.jpg" alt="Persona entrevistada en Colombia" loading="lazy"></figure><figure class="vz"><img src="img/voces-21.jpg" alt="Persona entrevistada en México" loading="lazy"></figure><figure class="vz"><img src="img/voces-17.jpg" alt="Persona entrevistada en Perú" loading="lazy" aria-hidden="true"></figure><figure class="vz"><img src="img/voces-07.jpg" alt="Persona entrevistada en Costa Rica" loading="lazy" aria-hidden="true"></figure><figure class="vz"><img src="img/voces-22.jpg" alt="Persona entrevistada en Canadá" loading="lazy" aria-hidden="true"></figure><figure class="vz"><img src="img/voces-12.jpg" alt="Persona entrevistada en Guatemala" loading="lazy" aria-hidden="true"></figure><figure class="vz"><img src="img/voces-06.jpg" alt="Persona entrevistada en Costa Rica" loading="lazy" aria-hidden="true"></figure><figure class="vz"><img src="img/voces-16.jpg" alt="Persona entrevistada en Perú" loading="lazy" aria-hidden="true"></figure><figure class="vz"><img src="img/voces-09.jpg" alt="Persona entrevistada en Ecuador" loading="lazy" aria-hidden="true"></figure><figure class="vz"><img src="img/voces-18.jpg" alt="Persona entrevistada en Perú" loading="lazy" aria-hidden="true"></figure><figure class="vz"><img src="img/voces-14.jpg" alt="Persona entrevistada en México" loading="lazy" aria-hidden="true"></figure><figure class="vz"><img src="img/voces-04.jpg" alt="Persona entrevistada en Colombia" loading="lazy" aria-hidden="true"></figure><figure class="vz"><img src="img/voces-21.jpg" alt="Persona entrevistada en México" loading="lazy" aria-hidden="true"></figure></div>
+</section>
+
+<style>
+.ruta{background:#00d97a;color:#06201a}
+.ruta .wrap{display:grid;grid-template-columns:1.15fr 1fr;gap:clamp(24px,4vw,64px);align-items:center}
+.mapa{position:relative;margin:0}
+.mapa img{width:100%;display:block}
+.pin{position:absolute;width:30px;height:30px;margin:-15px 0 0 -15px;border-radius:50%;border:0;background:transparent;cursor:pointer;padding:0}
+.pin::after{content:"";position:absolute;inset:7px;border-radius:50%;background:#fff;box-shadow:0 0 0 0 rgba(255,255,255,.7);transition:transform .2s}
+.pin:hover::after,.pin:focus-visible::after{transform:scale(1.35)}
+.pin.on::after{background:#fff;box-shadow:0 0 0 5px #06201a;animation:ping 1.8s infinite}
+@keyframes ping{50%{box-shadow:0 0 0 9px #06201a}}
+.ficha{background:#06201a;color:var(--ink);border-radius:20px;padding:clamp(22px,3vw,36px);min-height:300px}
+.ficha .n{color:var(--volt);font-weight:600;font-size:15px}
+.ficha h3{font-size:clamp(30px,4vw,44px);margin:6px 0 14px}
+.ficha p{color:var(--sand);margin:0 0 18px}
+.r-hl{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 18px}
+.r-hl button{width:64px;height:64px;border-radius:10px;border:2px solid transparent;background:center/cover;cursor:pointer;padding:0;transition:transform .2s,border-color .2s}
+.r-hl button:hover{transform:translateY(-2px);border-color:var(--volt)}
+.r-hl .more{background:rgba(255,255,255,.08);color:var(--ink);font:600 14px Outfit,sans-serif}
+.lb{position:fixed;inset:0;z-index:100;background:rgba(0,0,0,.92);display:none;align-items:center;justify-content:center}
+.lb.on{display:flex}
+.lb img{max-width:92vw;max-height:82vh;border-radius:12px;object-fit:contain}
+.lb .cap{position:absolute;left:0;right:0;bottom:22px;text-align:center;color:var(--sand);font-size:15px}
+.lb button{position:absolute;width:52px;height:52px;border-radius:50%;border:1px solid rgba(255,255,255,.4);background:rgba(0,0,0,.4);color:#fff;font-size:20px;cursor:pointer}
+.lb .x{top:18px;right:18px}.lb .p{left:18px;top:50%}.lb .n2{right:18px;top:50%}
+.ficha nav{display:flex;gap:10px}
+.ficha nav button{min-height:44px;padding:0 18px;border-radius:999px;border:1px solid var(--line);background:none;color:var(--ink);font:600 15px Outfit,system-ui,sans-serif;cursor:pointer}
+.ruta h2{margin-bottom:14px}
+.rbar{display:flex;gap:22px;flex-wrap:wrap;margin:0 0 6px;font-size:16px}.rbar b{font-size:26px;font-weight:800}
+.rhint{margin:0 0 18px;font-size:15px;opacity:.8}
+@media(max-width:820px){.ruta .wrap{grid-template-columns:1fr}}
+</style>
+<section class="band ruta" id="ruta">
+  <div class="wrap">
+    <figure class="mapa" id="mapa"><img src="img/mapa.jpg" alt="Mapa de la ruta de Electric Americas de Alaska a Patagonia"></figure>
+    <div>
+      <h2 data-es="La ruta, país por país" data-en="The route, country by country">La ruta, país por país</h2>
+      <p class="rbar"><span><b>14</b> <span data-es="países" data-en="countries">países</span></span><span><b>34.000</b> km</span><span><b>402</b> <span data-es="cargas" data-en="charges">cargas</span></span></p>
+      <p class="rhint" data-es="Tocá un punto del mapa para ver qué pasó en cada país." data-en="Tap a point on the map to see what happened in each country.">Tocá un punto del mapa para ver qué pasó en cada país.</p>
+      <div class="ficha" aria-live="polite">
+        <span class="n" id="r-n"></span>
+        <h3 id="r-t"></h3>
+        <p id="r-p"></p>
+        <div class="r-hl" id="r-hl"></div>
+        <nav><button type="button" id="r-prev" data-es="← Anterior" data-en="← Previous">← Anterior</button><button type="button" id="r-next" data-es="Siguiente →" data-en="Next →">Siguiente →</button></nav>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+.recargas{background:var(--bg2)}
+.recargas h2{max-width:22ch}
+.recargas .sub{color:var(--sand);max-width:62ch;margin:14px 0 0}
+.trio{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;margin-top:40px}
+.trio article{border-radius:18px;overflow:hidden;background:var(--bg);border:1px solid var(--line)}
+.trio img{width:100%;aspect-ratio:4/3;object-fit:cover;display:block}
+.trio div{padding:20px 22px 24px}
+.trio h3{font-size:24px;margin-bottom:8px}
+.trio h3 small{display:block;color:var(--volt);font:600 14px Outfit,system-ui,sans-serif;margin-bottom:6px}
+.trio p{margin:0;color:var(--soft)}
+@media(max-width:820px){.trio{grid-template-columns:1fr}}
+</style>
+<section class="band recargas">
+  <div class="wrap">
+    <h2 data-es="Tres hilos cuentan la historia" data-en="Three threads tell the story">Tres hilos cuentan la historia</h2>
+    <p class="sub" data-es="La serie avanza sobre tres tensiones que se cruzan en cada episodio: la del auto, la nuestra y la del mundo." data-en="The series moves forward on three tensions that cross in every episode: the car's, ours and the world's.">La serie avanza sobre tres tensiones que se cruzan en cada episodio: la del auto, la nuestra y la del mundo.</p>
+    <div class="trio">
+      <article><img src="img/mb-27.jpg" alt="Un Tesla solo en una ruta de curvas en el desierto · Un Tesla cargando junto a un lago" loading="lazy"><div><h3><small data-es="La energía del auto" data-en="The car's energy">La energía del auto</small><span data-es="El drama de la carga" data-en="The drama of charging">El drama de la carga</span></h3><p data-es="La ansiedad de llegar al próximo cargador: lograr la carga y seguir, o quedar parados en el medio de la nada. Más de 400 paradas, cada una con su propia tensión." data-en="The anxiety of reaching the next charger: get the charge and keep going, or get stuck in the middle of nowhere. Over 400 stops, each with its own tension.">La ansiedad de llegar al próximo cargador: lograr la carga y seguir, o quedar parados en el medio de la nada. Más de 400 paradas, cada una con su propia tensión.</p></div></article>
+      <article><img src="img/wing.jpg" alt="Wingfoil en un lago con niebla" loading="lazy"><div><h3><small data-es="La energía humana" data-en="Human energy">La energía humana</small><span data-es="Seguir adelante" data-en="Keep going">Seguir adelante</span></h3><p data-es="Ocho meses en la ruta ponen a prueba a todos: Oliver y Tuti como pareja, Martín con su familia, que se suma en grandes partes del viaje. El deporte y la naturaleza son la forma de recargarnos para seguir." data-en="Eight months on the road test everyone: Oliver and Tuti as a couple, Martín with his family, who join large parts of the trip. Sport and nature are how we recharge to keep going.">Ocho meses en la ruta ponen a prueba a todos: Oliver y Tuti como pareja, Martín con su familia, que se suma en grandes partes del viaje. El deporte y la naturaleza son la forma de recargarnos para seguir.</p></div></article>
+      <article><img src="img/tortuga.jpg" alt="Buceo junto a una tortuga marina" loading="lazy"><div><h3><small data-es="El propósito" data-en="The purpose">El propósito</small><span data-es="Lo que funciona" data-en="What works">Lo que funciona</span></h3><p data-es="Más de 80 entrevistas con personas a las que les está funcionando lo que hacen por el planeta. Les damos pantalla para mostrar un mensaje positivo e inspirar a otros a seguir ese camino." data-en="More than 80 interviews with people whose work for the planet is working. We give them a screen to share a positive message and inspire others to follow.">Más de 80 entrevistas con personas a las que les está funcionando lo que hacen por el planeta. Les damos pantalla para mostrar un mensaje positivo e inspirar a otros a seguir ese camino.</p></div></article>
+    </div>
+  </div>
+</section>
+
+<style>
+.estado{background:radial-gradient(900px 420px at 15% 0%,rgba(46,229,157,.14),transparent 60%),var(--bg2);border-block:1px solid var(--line)}
+.now{display:grid;grid-template-columns:auto 1fr;gap:18px 28px;align-items:center;border:1px solid rgba(46,229,157,.45);border-radius:20px;padding:clamp(22px,3vw,36px);background:rgba(46,229,157,.06)}
+.now .live{justify-self:start;display:inline-flex;align-items:center;gap:8px;background:var(--volt);color:#06201a;font-weight:700;font-size:14px;letter-spacing:.06em;text-transform:uppercase;border-radius:999px;padding:7px 14px;white-space:nowrap}
+.now .live i{width:8px;height:8px;border-radius:50%;background:#06201a;animation:blink 1.4s infinite}
+@keyframes blink{50%{opacity:.2}}
+.now h2{font-size:clamp(30px,4.4vw,56px);margin:0}
+.now p{grid-column:2;margin:0;color:var(--sand);font-size:clamp(16px,1.6vw,19px);max-width:60ch}
+.tl{list-style:none;margin:48px 0 0;padding:0;display:grid;grid-template-columns:repeat(8,minmax(0,1fr));position:relative}
+.tl::before,.tl::after{content:"";position:absolute;top:17px;left:6.25%;height:3px;border-radius:2px}
+.tl::before{right:6.25%;background:rgba(255,255,255,.12)}
+.tl::after{width:75%;background:linear-gradient(90deg,#2ee59d,#2ee59d 88%,#11aaff)}
+.tl li{position:relative;z-index:1;text-align:center;padding:0 6px}
+.tl .dot{width:36px;height:36px;border-radius:50%;margin:0 auto 14px;display:grid;place-items:center;background:var(--volt);color:#06201a;font-weight:800;font-size:16px}
+.tl .cur .dot{background:conic-gradient(var(--volt) 0 50%,#16312f 50% 100%);box-shadow:0 0 0 6px rgba(46,229,157,.18);animation:pulse 2.4s infinite;color:var(--ink)}
+.tl .next .dot{background:var(--bg);border:2px dashed var(--soft);color:var(--soft)}
+.tl b{display:block;font-size:16px;line-height:1.25}
+.tl span{display:block;font-size:14px;color:var(--soft);margin-top:4px}
+.tl .cur b{color:var(--volt)}
+@media(max-width:900px){
+.now{grid-template-columns:1fr}.now p{grid-column:1}
+.tl{grid-template-columns:1fr;gap:18px;margin-top:36px}
+.tl::before,.tl::after{top:18px;left:17px;width:3px;right:auto}
+.tl::before{bottom:18px;height:auto}
+.tl::after{height:80%}
+.tl li{display:grid;grid-template-columns:36px 1fr;gap:4px 16px;text-align:left;padding:0}
+.tl .dot{margin:0;grid-row:1/3}
+}
+</style>
+<section class="band estado" id="estado">
+  <div class="wrap">
+    <div class="now">
+      <span class="live"><i></i><span data-es="Ahora" data-en="Now">Ahora</span></span>
+      <h2 data-es="Etapa de distribución" data-en="Distribution stage">Etapa de distribución</h2>
+      <p data-es="El viaje está terminado y la serie está en postproducción. Hoy estamos cerrando acuerdos con compradores del contenido y conversando con posibles partners para el estreno de marzo de 2027." data-en="The journey is complete and the series is in post-production. We are now closing deals with content buyers and talking with potential partners ahead of the March 2027 premiere.">El viaje está terminado y la serie está en postproducción. Hoy estamos cerrando acuerdos con compradores del contenido y conversando con posibles partners para el estreno de marzo de 2027.</p>
+    </div>
+    <ol class="tl" aria-label="Línea de tiempo del proyecto">
+      <li><span class="dot">✓</span><b data-es="La idea loca" data-en="The crazy idea">La idea loca</b><span data-es="Unir las Américas en eléctrico" data-en="Linking the Americas, electric">Unir las Américas en eléctrico</span></li>
+      <li><span class="dot">✓</span><b data-es="Nace el proyecto" data-en="The project is born">Nace el proyecto</b><span data-es="Equipo, concepto y serie" data-en="Team, concept and series">Equipo, concepto y serie</span></li>
+      <li><span class="dot">✓</span><b data-es="Planificación y Kickstarter" data-en="Planning and Kickstarter">Planificación y Kickstarter</b><span data-es="Ruta, autos y financiación" data-en="Route, cars and funding">Ruta, autos y financiación</span></li>
+      <li><span class="dot">✓</span><b data-es="El viaje" data-en="The journey">El viaje</b><span data-es="8 meses, 14 países" data-en="8 months, 14 countries">8 meses, 14 países</span></li>
+      <li><span class="dot">✓</span><b data-es="Fin del viaje" data-en="End of the journey">Fin del viaje</b><span data-es="Llegada a la Patagonia" data-en="Arrival in Patagonia">Llegada a la Patagonia</span></li>
+      <li><span class="dot">✓</span><b data-es="Objetivo cumplido" data-en="Goal achieved">Objetivo cumplido</b><span data-es="De Alaska a Patagonia en eléctrico" data-en="Alaska to Patagonia, electric">De Alaska a Patagonia en eléctrico</span></li>
+      <li class="cur"><span class="dot" aria-hidden="true"></span><b data-es="Postproducción" data-en="Post-production">Postproducción</b><span data-es="Estamos por la mitad · piloto terminado" data-en="Halfway there · pilot finished">Estamos por la mitad · piloto terminado</span></li>
+      <li class="next"><span class="dot">★</span><b data-es="Estreno" data-en="Premiere">Estreno</b><span data-es="Marzo 2027" data-en="March 2027">Marzo 2027</span></li>
+    </ol>
+  </div>
+</section>
+
+<style>
+.piloto{background:radial-gradient(1200px 500px at 80% 0%,rgba(46,229,157,.18),transparent 60%),var(--bg)}
+.piloto .wrap{display:grid;grid-template-columns:1fr 1fr;gap:clamp(32px,5vw,72px);align-items:start}
+.badge{display:inline-block;background:var(--volt);color:#06201a;font-weight:600;font-size:14px;border-radius:999px;padding:5px 12px;margin-bottom:16px}
+.piloto p{color:var(--sand)}
+.pthumb{position:relative;display:block;width:100%;margin:22px 0 6px;padding:0;border:0;border-radius:16px;overflow:hidden;cursor:pointer;aspect-ratio:16/9;background:#000}
+.pthumb img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .4s}
+.pthumb:hover img{transform:scale(1.04)}
+.pthumb::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 45%,rgba(0,0,0,.75))}
+.pplay{position:absolute;left:50%;top:45%;transform:translate(-50%,-50%);width:72px;height:72px;border-radius:50%;background:var(--volt);display:grid;place-items:center;z-index:1;padding-left:4px}
+.plabel{position:absolute;left:18px;bottom:14px;z-index:1;text-align:left;color:#fff;display:grid}
+.plabel b{font-size:18px}.plabel span{font-size:14px;color:var(--sand)}
+form.flash{box-shadow:0 0 0 3px var(--volt)}
+.bar{height:12px;border-radius:6px;background:rgba(255,255,255,.1);overflow:hidden;margin:22px 0 8px}
+.bar i{display:block;height:100%;width:75%;background:linear-gradient(90deg,#2ee59d,#11aaff)}
+form{display:grid;gap:12px;background:var(--bg2);border:1px solid var(--line);border-radius:18px;padding:24px}
+label{font-size:14px;color:var(--soft);display:grid;gap:6px}
+input,textarea{font:16px Outfit,sans-serif;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:12px 14px;min-height:48px}
+textarea{min-height:96px;resize:vertical}
+.ok{display:none;color:var(--volt)}
+@media(max-width:820px){.piloto .wrap{grid-template-columns:1fr}}
+</style>
+<section class="band piloto" id="piloto">
+  <div class="wrap">
+    <div>
+      <span class="badge" data-es="El piloto ya está listo" data-en="The pilot is ready">El piloto ya está listo</span>
+      <h2 data-es="Mirá el primer episodio terminado" data-en="Watch the finished first episode">Mirá el primer episodio terminado</h2>
+      <button type="button" class="pthumb" id="pthumb" aria-label="Pedir acceso al piloto">
+        <img src="https://i.vimeocdn.com/video/1981281813-a021e89d3ef8d39c8d6dbb2321346a010a1e23e7760ed6bb251d4a7d6e83e0ad-d_1280x720" alt="Piloto: Axiomas de la aventura" onerror="this.onerror=null;this.src='img/oso.jpg'">
+        <span class="pplay"><svg width="22" height="24" viewBox="0 0 22 24"><path d="M0 0l22 12L0 24z" fill="#06201a"/></svg></span>
+        <span class="plabel"><b data-es="Episodio 1 · Axiomas de la aventura" data-en="Episode 1 · Axioms of Adventure">Episodio 1 · Axiomas de la aventura</b><span data-es="32 min · con contraseña" data-en="32 min · password protected">32 min · con contraseña</span></span>
+      </button>
+      <p data-es="El episodio piloto, Axiomas de la aventura, está terminado con color y sonido final, en español y con subtítulos en inglés. Lo compartimos con canales, distribuidores y partners: pedí acceso y te enviamos la contraseña." data-en="The pilot episode, Axioms of Adventure, is finished with final colour and sound, in Spanish with English subtitles. We share it with channels, distributors and partners: request access and we will send you the password.">El episodio piloto, Axiomas de la aventura, está terminado con color y sonido final, en español y con subtítulos en inglés. Lo compartimos con canales, distribuidores y partners: pedí acceso y te enviamos la contraseña.</p>
+      <p><b style="color:var(--ink)" data-es="La serie completa estará lista en marzo de 2027." data-en="The full series will be ready in March 2027.">La serie completa estará lista en marzo de 2027.</b></p>
+    </div>
+    <form id="pedido" novalidate>
+      <h3 style="font-size:24px" data-es="Pedir acceso al piloto" data-en="Request access to the pilot">Pedir acceso al piloto</h3>
+      <label><span data-es="Nombre" data-en="Name">Nombre</span><input id="f-nombre" name="nombre" required autocomplete="name"></label>
+      <label><span data-es="Empresa" data-en="Company">Empresa</span><input id="f-empresa" name="empresa" autocomplete="organization"></label>
+      <label><span>Email</span><input id="f-email" name="email" type="email" required autocomplete="email"></label>
+      <label><span data-es="Mensaje (opcional)" data-en="Message (optional)">Mensaje (opcional)</span><textarea id="f-msg" name="mensaje"></textarea></label>
+      <button class="btn volt" type="submit" data-es="Pedir la contraseña" data-en="Request the password">Pedir la contraseña</button>
+      <p class="ok" id="f-ok" data-es="Se abrió tu correo con el pedido listo para enviar. Si no se abrió, escribinos a oliver@electricamericas.org." data-en="Your email app opened with the request ready to send. If it didn't, write to oliver@electricamericas.org.">Se abrió tu correo con el pedido listo para enviar. Si no se abrió, escribinos a oliver@electricamericas.org.</p>
+    </form>
+  </div>
+</section>
+
+<style>
+.gal{background:#000;position:relative}
+.gal-head{position:absolute;z-index:3;top:0;left:0;right:0;padding:clamp(28px,4vw,56px) max(5vw,16px);display:flex;justify-content:space-between;align-items:start;gap:16px;background:linear-gradient(180deg,rgba(0,0,0,.65),transparent);pointer-events:none}
+.gal-head h2{font-size:clamp(30px,4.6vw,60px);margin:0;max-width:14ch}
+.gal-head .cnt{font:600 15px Outfit,system-ui,sans-serif;color:var(--sand);pointer-events:auto}
+.gal-stage{position:relative;height:min(92svh,900px);overflow:hidden}
+.gx{position:absolute;inset:0;margin:0;opacity:0;transition:opacity 1.4s ease}
+.gx.on{opacity:1;z-index:1}
+.gx img{width:100%;height:100%;object-fit:cover;display:block;transform:scale(1.1)}
+.gx.on img{animation:kb2 7s ease-out forwards}
+@keyframes kb2{from{transform:scale(1.12) translateX(1.5%)}to{transform:scale(1) translateX(0)}}
+.gx figcaption{position:absolute;left:max(5vw,16px);bottom:clamp(90px,12vh,130px);z-index:2;font-size:clamp(16px,1.6vw,20px);color:#fff;max-width:40ch;text-shadow:0 2px 12px rgba(0,0,0,.6);opacity:0;transform:translateY(10px);transition:all .8s .5s}
+.gx.on figcaption{opacity:1;transform:none}
+.gx::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 55%,rgba(0,0,0,.7))}
+.gal-ctrl{position:absolute;z-index:3;right:max(5vw,16px);bottom:clamp(90px,12vh,130px);display:flex;gap:8px}
+.gal-ctrl button{width:52px;height:52px;border-radius:50%;border:1px solid rgba(255,255,255,.4);background:rgba(0,0,0,.35);color:#fff;font-size:20px;cursor:pointer;backdrop-filter:blur(4px)}
+.gal-ctrl button:hover{border-color:var(--volt);color:var(--volt)}
+.gal-prog{position:absolute;z-index:3;left:0;bottom:0;height:3px;background:var(--volt);width:0}
+.gal-prog.run{animation:prog 5s linear forwards}
+@keyframes prog{to{width:100%}}
+.gal-thumbs{display:flex;gap:6px;overflow-x:auto;padding:10px max(5vw,16px) 16px;background:#000;scrollbar-width:none}
+.gal-thumbs::-webkit-scrollbar{display:none}
+.gal-thumbs button{flex:0 0 auto;width:96px;height:60px;border-radius:8px;border:2px solid transparent;background:center/cover;opacity:.45;cursor:pointer;padding:0;transition:opacity .3s}
+.gal-thumbs button.on,.gal-thumbs button:hover{opacity:1}
+.gal-thumbs button.on{border-color:var(--volt)}
+@media(max-width:640px){.gal-stage{height:72svh}.gal-thumbs button{width:72px;height:46px}}
+@media(prefers-reduced-motion:reduce){.gx.on img{animation:none;transform:none}}
+</style>
+<section class="gal" id="galeria" aria-label="Galería del viaje">
+  <div class="gal-head"><h2 data-es="El viaje en imágenes" data-en="The journey in pictures">El viaje en imágenes</h2><span class="cnt" id="gal-cnt"></span></div>
+  <div class="gal-stage" id="gal-stage"><figure class="gx on"><img src="img/mb-32.jpg" alt="Ruta entre el desierto y el Pacífico en Perú"><figcaption data-es="Perú" data-en="Peru">Perú</figcaption></figure><figure class="gx"><img src="img/mb-01.jpg" alt="El equipo con los dos Tesla frente a los glaciares de Alaska"></figure><figure class="gx"><img src="img/mb-31.jpg" alt="Dunas y el oasis de Huacachina desde el drone" loading="lazy"><figcaption data-es="Perú" data-en="Peru">Perú</figcaption></figure><figure class="gx"><img src="img/mb-27.jpg" alt="Un Tesla por una ruta de curvas entre cerros en Perú" loading="lazy"><figcaption data-es="Perú" data-en="Peru">Perú</figcaption></figure><figure class="gx"><img src="img/mb-16.jpg" alt="Los dos Tesla en una ruta de Alaska con un volcán nevado al fondo" loading="lazy"></figure><figure class="gx"><img src="img/mb-05.jpg" alt="Los dos autos en el desierto de altura, visto desde un drone" loading="lazy"></figure><figure class="gx"><img src="img/desierto.jpg" alt="Los dos Tesla en el desierto" loading="lazy"></figure><figure class="gx"><img src="img/mb-11.jpg" alt="Stand up paddle frente a un iceberg en Alaska" loading="lazy"></figure><figure class="gx"><img src="img/mb-28.jpg" alt="Vista cenital de un Tesla en un camino de tierra en Perú" loading="lazy"><figcaption data-es="Perú" data-en="Peru">Perú</figcaption></figure><figure class="gx"><img src="img/mb-10.jpg" alt="Kitesurf frente a una isla en un lago de la Patagonia" loading="lazy"></figure><figure class="gx"><img src="img/polvo.jpg" alt="Un Tesla levanta polvo en el altiplano" loading="lazy"></figure><figure class="gx"><img src="img/mb-29.jpg" alt="Los dos Tesla frente a una playa de la costa peruana" loading="lazy"><figcaption data-es="Perú" data-en="Peru">Perú</figcaption></figure><figure class="gx"><img src="img/mb-06.jpg" alt="Volando el drone FPV en el valle de Cocora" loading="lazy"></figure><figure class="gx"><img src="img/mb-18.jpg" alt="En el altiplano, frente a una laguna" loading="lazy"></figure><figure class="gx"><img src="img/mb-30.jpg" alt="Laguna de altura en los Andes peruanos" loading="lazy"><figcaption data-es="Perú" data-en="Peru">Perú</figcaption></figure><figure class="gx"><img src="img/mb-03.jpg" alt="Un oso en la ruta frente al Model X" loading="lazy"></figure><figure class="gx"><img src="img/ruta.jpg" alt="Un Tesla en una ruta entre árboles" loading="lazy"></figure><figure class="gx"><img src="img/mb-33.jpg" alt="El Model X junto a un micro en un pueblo del desierto peruano" loading="lazy"><figcaption data-es="Perú" data-en="Peru">Perú</figcaption></figure><figure class="gx"><img src="img/mb-07.jpg" alt="Surf en una ola tubular" loading="lazy"></figure><figure class="gx"><img src="img/parapente.jpg" alt="Parapente frente a una montaña nevada" loading="lazy"></figure><figure class="gx"><img src="img/mb-14.jpg" alt="Las familias se suman al viaje en Baja California" loading="lazy"></figure><figure class="gx"><img src="img/mb-34.jpg" alt="El equipo con los dos Tesla frente a un taller mecánico en Perú" loading="lazy"><figcaption data-es="Perú" data-en="Peru">Perú</figcaption></figure><figure class="gx"><img src="img/wing.jpg" alt="Wingfoil en un lago con niebla" loading="lazy"></figure><figure class="gx"><img src="img/mb-42.jpg" alt="Los dos Tesla rumbo a un volcán nevado en la Puna" loading="lazy"><figcaption data-es="Argentina" data-en="Argentina">Argentina</figcaption></figure><figure class="gx"><img src="img/mb-37.jpg" alt="Los dos Tesla entre rocas gigantes en un cañón de la Puna" loading="lazy"><figcaption data-es="Argentina" data-en="Argentina">Argentina</figcaption></figure><figure class="gx"><img src="img/mb-35.jpg" alt="El Model X frente a una roca gigante en la Puna argentina" loading="lazy"><figcaption data-es="Argentina" data-en="Argentina">Argentina</figcaption></figure><figure class="gx"><img src="img/mb-43.jpg" alt="Llamas cruzando la ruta frente al Model 3" loading="lazy"><figcaption data-es="Argentina" data-en="Argentina">Argentina</figcaption></figure><figure class="gx"><img src="img/mb-36.jpg" alt="Llamas en el altiplano argentino" loading="lazy"><figcaption data-es="Argentina" data-en="Argentina">Argentina</figcaption></figure><figure class="gx"><img src="img/mb-41.jpg" alt="El glaciar Perito Moreno y los Andes patagónicos" loading="lazy"><figcaption data-es="Argentina" data-en="Argentina">Argentina</figcaption></figure><figure class="gx"><img src="img/mb-38.jpg" alt="Glaciar Perito Moreno, Patagonia" loading="lazy"><figcaption data-es="Argentina" data-en="Argentina">Argentina</figcaption></figure><figure class="gx"><img src="img/mb-39.jpg" alt="Frente del glaciar Perito Moreno" loading="lazy"><figcaption data-es="Argentina" data-en="Argentina">Argentina</figcaption></figure><figure class="gx"><img src="img/mb-40.jpg" alt="Las paredes de hielo del Perito Moreno" loading="lazy"><figcaption data-es="Argentina" data-en="Argentina">Argentina</figcaption></figure>
+    <div class="gal-ctrl"><button type="button" id="gal-prev" aria-label="Anterior">←</button><button type="button" id="gal-next" aria-label="Siguiente">→</button></div>
+    <i class="gal-prog" id="gal-prog"></i>
+  </div>
+  <div class="gal-thumbs" id="gal-thumbs"><button type="button" style="background-image:url(img/mb-32.jpg)" aria-label="Foto 1"></button><button type="button" style="background-image:url(img/mb-01.jpg)" aria-label="Foto 2"></button><button type="button" style="background-image:url(img/mb-31.jpg)" aria-label="Foto 3"></button><button type="button" style="background-image:url(img/mb-27.jpg)" aria-label="Foto 4"></button><button type="button" style="background-image:url(img/mb-16.jpg)" aria-label="Foto 5"></button><button type="button" style="background-image:url(img/mb-05.jpg)" aria-label="Foto 6"></button><button type="button" style="background-image:url(img/desierto.jpg)" aria-label="Foto 7"></button><button type="button" style="background-image:url(img/mb-11.jpg)" aria-label="Foto 8"></button><button type="button" style="background-image:url(img/mb-28.jpg)" aria-label="Foto 9"></button><button type="button" style="background-image:url(img/mb-10.jpg)" aria-label="Foto 10"></button><button type="button" style="background-image:url(img/polvo.jpg)" aria-label="Foto 11"></button><button type="button" style="background-image:url(img/mb-29.jpg)" aria-label="Foto 12"></button><button type="button" style="background-image:url(img/mb-06.jpg)" aria-label="Foto 13"></button><button type="button" style="background-image:url(img/mb-18.jpg)" aria-label="Foto 14"></button><button type="button" style="background-image:url(img/mb-30.jpg)" aria-label="Foto 15"></button><button type="button" style="background-image:url(img/mb-03.jpg)" aria-label="Foto 16"></button><button type="button" style="background-image:url(img/ruta.jpg)" aria-label="Foto 17"></button><button type="button" style="background-image:url(img/mb-33.jpg)" aria-label="Foto 18"></button><button type="button" style="background-image:url(img/mb-07.jpg)" aria-label="Foto 19"></button><button type="button" style="background-image:url(img/parapente.jpg)" aria-label="Foto 20"></button><button type="button" style="background-image:url(img/mb-14.jpg)" aria-label="Foto 21"></button><button type="button" style="background-image:url(img/mb-34.jpg)" aria-label="Foto 23"></button><button type="button" style="background-image:url(img/wing.jpg)" aria-label="Foto 24"></button><button type="button" style="background-image:url(img/mb-42.jpg)" aria-label="Foto"></button><button type="button" style="background-image:url(img/mb-37.jpg)" aria-label="Foto"></button><button type="button" style="background-image:url(img/mb-35.jpg)" aria-label="Foto"></button><button type="button" style="background-image:url(img/mb-43.jpg)" aria-label="Foto"></button><button type="button" style="background-image:url(img/mb-36.jpg)" aria-label="Foto"></button><button type="button" style="background-image:url(img/mb-41.jpg)" aria-label="Foto"></button><button type="button" style="background-image:url(img/mb-38.jpg)" aria-label="Foto"></button><button type="button" style="background-image:url(img/mb-39.jpg)" aria-label="Foto"></button><button type="button" style="background-image:url(img/mb-40.jpg)" aria-label="Foto"></button></div>
+</section>
+
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Foto"><img id="lb-img" alt=""><span class="cap" id="lb-cap"></span><button type="button" class="x" id="lb-x" aria-label="Cerrar">✕</button><button type="button" class="p" id="lb-p" aria-label="Anterior">←</button><button type="button" class="n2" id="lb-n" aria-label="Siguiente">→</button></div>
+
+<style>
+footer{padding:48px max(5vw,16px);border-top:1px solid var(--line);display:flex;flex-wrap:wrap;gap:20px;justify-content:space-between;align-items:center;color:var(--soft);font-size:15px}
+footer img{height:30px}
+footer a{color:var(--ink)}
+</style>
+<footer>
+  <img src="img/logo-blanco.png" alt="Electric Americas">
+  <span><a href="mailto:oliver@electricamericas.org">oliver@electricamericas.org</a> · <a href="https://www.instagram.com/electric_americas/">Instagram</a> · <a href="https://www.youtube.com/@electricamericas">YouTube</a></span>
+</footer>
+
+<style>
+.modal{position:fixed;inset:0;z-index:50;background:rgba(0,0,0,.88);display:none;place-items:center;padding:16px}
+.modal.on{display:grid}
+.modal .box{width:min(1100px,100%)}
+.modal .frame{position:relative;aspect-ratio:16/9;background:#000;border-radius:12px;overflow:hidden}
+.modal iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.modal .bar2{display:flex;justify-content:space-between;align-items:center;margin-top:12px;font-size:15px}
+.modal button{background:none;border:1px solid var(--line);color:var(--ink);border-radius:999px;min-height:44px;padding:0 18px;font:600 15px Outfit,system-ui,sans-serif;cursor:pointer}
+</style>
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-label="Video">
+  <div class="box">
+    <div class="frame" id="frame"></div>
+    <div class="bar2"><a id="m-link" href="#" target="_blank" rel="noreferrer" data-es="Abrir en una pestaña nueva" data-en="Open in a new tab">Abrir en una pestaña nueva</a><button type="button" id="m-close" data-es="Cerrar" data-en="Close">Cerrar</button></div>
+  </div>
+</div>
+
+<script>
+{
+  const VIDEOS = {
+    trailer: { es: { embed: "https://www.youtube.com/embed/yZUgM_bLx0M?autoplay=1&rel=0", link: "https://www.youtube.com/watch?v=yZUgM_bLx0M" },
+               en: { embed: "https://www.youtube.com/embed/XjQfylyA4Ao?autoplay=1&rel=0", link: "https://www.youtube.com/watch?v=XjQfylyA4Ao" } },
+    extended: { es: { embed: "https://player.vimeo.com/video/821234513?autoplay=1", link: "https://vimeo.com/821234513" },
+                en: { embed: "https://player.vimeo.com/video/944681057?autoplay=1", link: "https://vimeo.com/944681057" } }
+  };
+  let lang = "es";
+  const setLang = (l) => {
+    lang = l;
+    document.documentElement.lang = l;
+    document.querySelectorAll("[data-" + l + "]").forEach((el) => { el.textContent = el.dataset[l]; });
+    document.querySelectorAll(".lang button").forEach((b) => b.setAttribute("aria-pressed", String(b.dataset.lang === l)));
+    try { localStorage.setItem("ea-lang", l); } catch (e) {}
+    if (window.__showR) window.__showR();
+  };
+  document.querySelectorAll(".lang button").forEach((b) => b.addEventListener("click", () => setLang(b.dataset.lang)));
+  let saved = null;
+  try { saved = localStorage.getItem("ea-lang"); } catch (e) {}
+  if (saved === "en" || (!saved && !(navigator.language || "es").startsWith("es"))) setLang("en");
+
+
+  const RUTA = [
+    ["alaska", 14.4, 19.4, "Alaska", "Alaska", "El punto de partida, en el extremo norte de América. Frío, rutas eternas, osos al costado del camino y los primeros cargadores del viaje.", "The starting point, at the top of North America. Cold, endless roads, bears by the roadside and the first chargers of the trip."],
+    ["canada", 34.9, 23.25, "Canadá", "Canada", "Lo inesperado: puntos de carga cerrados en medio de la nada. Días de incertidumbre en los que no sabíamos si el viaje podía seguir.", "The unexpected: closed chargers in the middle of nowhere. Days of uncertainty when we didn't know if the trip could go on."],
+    ["usa", 37.3, 36.0, "Estados Unidos", "United States", "Big Sur, Santa Cruz y la costa oeste: entrevistas con ONG, mucho surf y escenarios increíbles.", "Big Sur, Santa Cruz and the west coast: interviews with NGOs, lots of surfing and incredible scenery."],
+    ["mexico", 50.6, 47.0, "México", "Mexico", "Toda Baja California y el cruce hacia el continente. Desiertos y mar, pero también la duda sobre la seguridad y el drama de manejar de noche por zonas peligrosas.", "All of Baja California and the crossing to the mainland. Deserts and sea, but also safety doubts and the drama of driving at night through dangerous areas."],
+    ["guatemala", 53.2, 48.6, "Guatemala", "Guatemala", "El lago de Atitlán entre volcanes, comunidades mayas y proyectos de permacultura. Vuelos en parapente y kayak frente al volcán.", "Lake Atitlán among volcanoes, Mayan communities and permaculture projects. Paragliding flights and kayaking beneath the volcano."],
+    ["elsalvador", 55.7, 49.8, "El Salvador", "El Salvador", "Surf City: entrevistamos a la ministra de Turismo y a los mejores surfistas del país.", "Surf City: we interviewed the Minister of Tourism and the country's best surfers."],
+    ["nicaragua", 58.5, 51.25, "Nicaragua", "Nicaragua", "Lagos, volcanes y un lugar muy mágico. Y un drama inesperado con el Estado por llevar equipos de filmación.", "Lakes, volcanoes and a truly magical place. And unexpected drama with the authorities over our film gear."],
+    ["costarica", 61.3, 52.5, "Costa Rica", "Costa Rica", "Uno de los países más verdes del mundo: energía renovable, selva y océano.", "One of the greenest countries in the world: renewable energy, jungle and ocean."],
+    ["panama", 63.7, 54.5, "Panamá", "Panama", "Donde se corta la ruta: mandamos los autos en contenedor y nosotros navegamos a Colombia en catamarán.", "Where the road ends: we shipped the cars in a container and sailed to Colombia on a catamaran."],
+    ["colombia", 67.3, 54.5, "Colombia", "Colombia", "El valle de Cocora, el eje cafetero y Medellín, con sus proyectos de sustentabilidad y la Comuna 13.", "The Cocora valley, the coffee region and Medellín, with its sustainability projects and Comuna 13."],
+    ["ecuador", 65.0, 60.1, "Ecuador", "Ecuador", "El viaje hacia adentro: buscamos una transformación espiritual y participamos en una ceremonia de ayahuasca.", "The inner journey: we sought a spiritual transformation and took part in an ayahuasca ceremony."],
+    ["peru", 68.3, 66.2, "Perú", "Peru", "La selva alta de Oxapampa y el cruce de los Andes, donde casi nos quedamos sin oxígeno y sin batería en plena subida.", "The high jungle of Oxapampa and the crossing of the Andes, where we nearly ran out of oxygen and battery on the climb."],
+    ["chile", 71.0, 73.9, "Chile", "Chile", "Las minas de litio por dentro: las empresas, el mineral y las comunidades que viven alrededor. Después, Punta de Lobos, proyectos de ONG y surf de nivel mundial.", "Inside the lithium mines: the companies, the mineral and the communities living around them. Then Punta de Lobos, NGO projects and world-class surf."],
+    ["argentina", 72.5, 79.8, "Argentina", "Argentina", "La recta final: bodegas, emprendedores y montañas y paisajes que no creíamos reales.", "The final stretch: wineries, entrepreneurs, and mountains and landscapes we didn't believe were real."],
+    ["patagonia", 74.2, 91.4, "Patagonia · Ushuaia", "Patagonia · Ushuaia", "Ushuaia: llegar literalmente al fin del mundo y cumplir el objetivo, después de 34.000 kilómetros eléctricos.", "Ushuaia: literally reaching the end of the world and achieving the goal, after 34,000 electric kilometres."]
+  ];
+  const mapa = document.getElementById("mapa");
+  let ri = 0;
+  RUTA.forEach((r, i) => {
+    const b = document.createElement("button");
+    b.type = "button"; b.className = "pin"; b.style.left = r[1] + "%"; b.style.top = r[2] + "%";
+    b.setAttribute("aria-label", r[3]);
+    b.addEventListener("click", () => showR(i));
+    mapa.appendChild(b);
+  });
+  const HL = {"alaska": ["pais-alaska-06", "pais-alaska-01", "pais-alaska-02", "pais-alaska-03", "pais-alaska-04", "pais-alaska-05", "pais-alaska-07", "pais-alaska-08", "pais-alaska-09", "pais-alaska-10", "mb-16", "mb-03", "mb-01", "mb-11", "mb-02"], "canada": ["pais-canada-13", "pais-canada-01", "pais-canada-02", "pais-canada-03", "pais-canada-04", "pais-canada-05", "pais-canada-06", "pais-canada-07", "pais-canada-08", "pais-canada-09", "pais-canada-10", "pais-canada-11", "pais-canada-12", "voces-01", "voces-22"], "usa": ["pais-usa-05", "pais-usa-03", "pais-usa-01", "pais-usa-04", "pais-usa-02", "pais-usa-06", "pais-usa-07", "pais-usa-08", "pais-usa-09", "pais-usa-10", "pais-usa-11", "pais-usa-12", "voces-19", "voces-20"], "mexico": ["pais-mexico-01", "pais-mexico-02", "pais-mexico-03", "pais-mexico-04", "pais-mexico-05", "pais-mexico-06", "pais-mexico-07", "pais-mexico-08", "pais-mexico-09", "pais-mexico-10", "pais-mexico-11", "pais-mexico-12", "pais-mexico-13", "pais-mexico-14", "pais-mexico-15", "pais-mexico-16", "pais-mexico-17", "pais-mexico-18", "pais-mexico-19", "pais-mexico-20", "pais-mexico-21", "pais-mexico-22", "pais-mexico-23", "pais-mexico-24", "pais-mexico-25", "pais-mexico-26", "pais-mexico-27", "mb-14", "mb-20", "mb-24", "mb-23", "voces-13", "voces-14", "voces-21"], "elsalvador": ["pais-elsalvador-02", "pais-elsalvador-01", "pais-elsalvador-07", "pais-elsalvador-05", "pais-elsalvador-03", "pais-elsalvador-04", "pais-elsalvador-06"], "costarica": ["pais-costarica-01", "pais-costarica-02", "pais-costarica-03", "pais-costarica-04", "pais-costarica-05", "pais-costarica-06", "pais-costarica-07", "pais-costarica-08", "pais-costarica-09", "pais-costarica-10", "pais-costarica-11", "pais-costarica-12", "pais-costarica-13", "pais-costarica-14", "pais-costarica-15", "pais-costarica-16", "pais-costarica-17", "pais-costarica-18", "pais-costarica-19", "pais-costarica-20", "pais-costarica-21", "pais-costarica-22", "pais-costarica-23", "pais-costarica-24", "pais-costarica-25", "pais-costarica-26", "mb-19", "mb-25", "mb-26", "voces-05", "voces-06", "voces-07"], "panama": ["pais-panama-01", "pais-panama-02", "pais-panama-03", "pais-panama-04", "pais-panama-05", "pais-panama-06", "pais-panama-07", "pais-panama-08", "pais-panama-09", "pais-panama-10", "pais-panama-11", "pais-panama-12", "pais-panama-13", "pais-panama-14", "pais-panama-15", "pais-panama-16", "pais-panama-17", "pais-panama-18", "pais-panama-19", "pais-panama-20", "pais-panama-21", "pais-panama-22", "pais-panama-23", "pais-panama-24", "pais-panama-25", "pais-panama-26", "pais-panama-27", "pais-panama-28", "voces-15"], "colombia": ["pais-colombia-20", "pais-colombia-21", "pais-colombia-22", "pais-colombia-23", "pais-colombia-01", "pais-colombia-02", "pais-colombia-03", "pais-colombia-04", "pais-colombia-05", "pais-colombia-06", "pais-colombia-07", "pais-colombia-08", "pais-colombia-09", "pais-colombia-10", "pais-colombia-11", "pais-colombia-12", "pais-colombia-13", "pais-colombia-14", "pais-colombia-15", "pais-colombia-16", "pais-colombia-17", "pais-colombia-18", "pais-colombia-19", "pais-colombia-24", "pais-colombia-25", "pais-colombia-26", "pais-colombia-27", "pais-colombia-28", "pais-colombia-29", "pais-colombia-30", "pais-colombia-31", "pais-colombia-32", "pais-colombia-33", "pais-colombia-34", "pais-colombia-35", "pais-colombia-36", "mb-06", "mb-09", "voces-02", "voces-03", "voces-04"], "ecuador": ["pais-ecuador-01", "pais-ecuador-02", "pais-ecuador-03", "pais-ecuador-04", "pais-ecuador-05", "pais-ecuador-06", "pais-ecuador-07", "pais-ecuador-08", "pais-ecuador-09", "pais-ecuador-10", "pais-ecuador-11", "pais-ecuador-12", "pais-ecuador-13", "pais-ecuador-14", "voces-08", "voces-09"], "peru": ["pais-peru-01", "pais-peru-02", "pais-peru-03", "pais-peru-04", "pais-peru-05", "pais-peru-06", "pais-peru-07", "pais-peru-08", "pais-peru-09", "pais-peru-10", "pais-peru-11", "pais-peru-12", "pais-peru-13", "pais-peru-14", "pais-peru-15", "pais-peru-16", "pais-peru-17", "pais-peru-18", "pais-peru-19", "pais-peru-20", "mb-31", "mb-32", "mb-27", "mb-29", "mb-34", "voces-16", "voces-17", "voces-18"], "argentina": ["pais-argentina-01", "pais-argentina-02", "mb-42", "mb-37", "mb-35", "mb-43", "mb-36"], "patagonia": ["pais-patagonia-01", "pais-patagonia-02", "pais-patagonia-03", "pais-patagonia-04", "pais-patagonia-05", "pais-patagonia-06", "pais-patagonia-07", "pais-patagonia-08", "pais-patagonia-09", "pais-patagonia-10", "pais-patagonia-11", "pais-patagonia-12", "pais-patagonia-13", "mb-41", "mb-38", "mb-39", "mb-40"], "guatemala": ["pais-guatemala-15", "pais-guatemala-02", "pais-guatemala-01", "pais-guatemala-04", "pais-guatemala-03", "pais-guatemala-05", "pais-guatemala-06", "pais-guatemala-07", "pais-guatemala-08", "pais-guatemala-09", "pais-guatemala-10", "pais-guatemala-11", "pais-guatemala-12", "pais-guatemala-13", "pais-guatemala-14", "voces-12"], "chile": ["pais-chile-01", "pais-chile-02", "pais-chile-03", "pais-chile-04", "pais-chile-05", "pais-chile-06", "pais-chile-07", "pais-chile-08", "pais-chile-09", "pais-chile-10", "pais-chile-11", "pais-chile-12", "pais-chile-13", "pais-chile-14", "pais-chile-15", "pais-chile-16", "pais-chile-17", "pais-chile-18", "pais-chile-19", "pais-chile-20"]};
+  let LB=[],lk=0,lcap="";
+  const lb=document.getElementById("lb"), lbi=document.getElementById("lb-img"), lbc=document.getElementById("lb-cap");
+  const drawLB=()=>{lbi.src="img/"+LB[lk]+".jpg";lbc.textContent=lcap+" · "+(lk+1)+" / "+LB.length;};
+  function openLB(list,i,cap){LB=list;lk=i;lcap=cap;drawLB();lb.classList.add("on");document.getElementById("lb-x").focus();}
+  const closeLB=()=>lb.classList.remove("on");
+  document.getElementById("lb-x").onclick=closeLB;
+  document.getElementById("lb-p").onclick=()=>{lk=(lk-1+LB.length)%LB.length;drawLB();};
+  document.getElementById("lb-n").onclick=()=>{lk=(lk+1)%LB.length;drawLB();};
+  lb.addEventListener("click",e=>{if(e.target===lb)closeLB();});
+  document.addEventListener("keydown",e=>{if(!lb.classList.contains("on"))return;if(e.key==="Escape")closeLB();if(e.key==="ArrowRight")document.getElementById("lb-n").click();if(e.key==="ArrowLeft")document.getElementById("lb-p").click();});
+  const showR = (i) => {
+    ri = (i + RUTA.length) % RUTA.length;
+    const r = RUTA[ri], en = lang === "en";
+    document.getElementById("r-n").textContent = (ri + 1) + " / " + RUTA.length;
+    document.getElementById("r-t").textContent = en ? r[4] : r[3];
+    document.getElementById("r-p").textContent = en ? r[6] : r[5];
+    const hl=document.getElementById("r-hl"); hl.innerHTML="";
+    (HL[r[0]]||[]).slice(0,5).forEach((k,j,arr)=>{const b=document.createElement("button");b.type="button";b.style.backgroundImage="url(img/"+k+".jpg)";b.setAttribute("aria-label",(en?"Photo ":"Foto ")+(j+1));b.onclick=()=>openLB(HL[r[0]],j,en?r[4]:r[3]);hl.appendChild(b);});
+    const tot=(HL[r[0]]||[]).length; if(tot>5){const m=document.createElement("button");m.type="button";m.className="more";m.textContent="+"+(tot-5);m.onclick=()=>openLB(HL[r[0]],5,en?r[4]:r[3]);hl.appendChild(m);}
+    mapa.querySelectorAll(".pin").forEach((p, k) => p.classList.toggle("on", k === ri));
+  };
+  window.__showR = () => showR(ri);
+  document.getElementById("r-prev").addEventListener("click", () => showR(ri - 1));
+  document.getElementById("r-next").addEventListener("click", () => showR(ri + 1));
+  showR(0);
+
+
+
+
+  const track = document.getElementById("track");
+  const step = (dir) => {
+    const sl = track.querySelector(".sl"); const w = sl ? sl.getBoundingClientRect().width + 12 : 400;
+    const max = track.scrollWidth - track.clientWidth - 4;
+    if (dir > 0 && track.scrollLeft >= max) track.scrollTo({ left: 0 });
+    else track.scrollBy({ left: dir * w });
+  };
+  document.getElementById("bk-prev").addEventListener("click", () => step(-1));
+  document.getElementById("bk-next").addEventListener("click", () => step(1));
+  track.addEventListener("keydown", (e) => { if (e.key === "ArrowRight") step(1); if (e.key === "ArrowLeft") step(-1); });
+  let pausa = false;
+  track.addEventListener("mouseenter", () => { pausa = true; });
+  track.addEventListener("mouseleave", () => { pausa = false; });
+  track.addEventListener("touchstart", () => { pausa = true; }, { passive: true });
+  if (!window.matchMedia("(prefers-reduced-motion: reduce)").matches) setInterval(() => { if (!pausa && !document.hidden) step(1); }, 3500);
+
+  const modal = document.getElementById("modal"), frame = document.getElementById("frame"), mlink = document.getElementById("m-link");
+  const open = (key) => {
+    const v = VIDEOS[key][lang];
+    frame.innerHTML = "";
+    const f = document.createElement("iframe");
+    f.src = v.embed; f.allow = "autoplay; fullscreen; picture-in-picture"; f.allowFullscreen = true; f.title = "Electric Americas";
+    frame.appendChild(f);
+    mlink.href = v.link;
+    modal.classList.add("on");
+  };
+  const close = () => { modal.classList.remove("on"); frame.innerHTML = ""; };
+  document.querySelectorAll("[data-video]").forEach((b) => b.addEventListener("click", () => open(b.dataset.video)));
+  document.getElementById("m-close").addEventListener("click", close);
+  modal.addEventListener("click", (e) => { if (e.target === modal) close(); });
+  document.addEventListener("keydown", (e) => { if (e.key === "Escape") close(); });
+
+
+  document.getElementById("pthumb").addEventListener("click", () => {
+    const f = document.getElementById("pedido");
+    f.scrollIntoView({ behavior: "smooth", block: "center" });
+    f.classList.add("flash"); setTimeout(() => f.classList.remove("flash"), 1600);
+    setTimeout(() => document.getElementById("f-nombre").focus({ preventScroll: true }), 500);
+  });
+  document.getElementById("pedido").addEventListener("submit", (e) => {
+    e.preventDefault();
+    const nombre = document.getElementById("f-nombre").value.trim();
+    const email = document.getElementById("f-email").value.trim();
+    if (!nombre || !email.includes("@")) { document.getElementById(!nombre ? "f-nombre" : "f-email").focus(); return; }
+    const empresa = document.getElementById("f-empresa").value.trim();
+    const msg = document.getElementById("f-msg").value.trim();
+    const asunto = lang === "es" ? "Acceso al piloto de Electric Americas" : "Electric Americas pilot access";
+    const cuerpo = `${nombre}${empresa ? " · " + empresa : ""}\n${email}\n\n${msg}`;
+    window.location.href = "mailto:oliver@electricamericas.org?subject=" + encodeURIComponent(asunto) + "&body=" + encodeURIComponent(cuerpo);
+    document.getElementById("f-ok").style.display = "block";
+  });
+}
+
+  // Mosaico: cada recuadro cambia a su ritmo
+  (() => {
+    document.querySelectorAll("#mosaic .mz").forEach((m,j)=>{
+      const I=[...m.querySelectorAll("img")]; let k=0;
+      setTimeout(()=>setInterval(()=>{if(document.hidden)return;I[k].classList.remove("on");k=(k+1)%I.length;I[k].classList.add("on");},4200),j*1400);
+    });
+  })();
+
+  // Galería final
+  (() => {
+    const S=[...document.querySelectorAll("#gal-stage .gx")], T=[...document.querySelectorAll("#gal-thumbs button")], cnt=document.getElementById("gal-cnt"), pr=document.getElementById("gal-prog"), st=document.getElementById("gal-stage");
+    if(!S.length) return; let k=0,t,pausa=false;
+    const go=(i)=>{S[k].classList.remove("on");T[k].classList.remove("on");k=(i+S.length)%S.length;S[k].classList.add("on");T[k].classList.add("on");
+      const im=S[k].querySelector("img"); im.loading="eager"; const nx=S[(k+1)%S.length].querySelector("img"); nx.loading="eager";
+      cnt.textContent=String(k+1).padStart(2,"0")+" / "+S.length;
+      const th=T[k].parentNode; th.scrollTo({left:T[k].offsetLeft-th.clientWidth/2+T[k].offsetWidth/2,behavior:"smooth"});
+      pr.classList.remove("run"); void pr.offsetWidth; if(!pausa) pr.classList.add("run");};
+    const reset=()=>{clearInterval(t);t=setInterval(()=>{if(!pausa&&!document.hidden)go(k+1);},5000);};
+    document.getElementById("gal-prev").onclick=()=>{go(k-1);reset();};
+    document.getElementById("gal-next").onclick=()=>{go(k+1);reset();};
+    T.forEach((b,i)=>b.onclick=()=>{go(i);reset();});
+    st.addEventListener("mouseenter",()=>{pausa=true;pr.classList.remove("run");});
+    st.addEventListener("mouseleave",()=>{pausa=false;go(k);reset();});
+    let x0=null; st.addEventListener("touchstart",e=>{x0=e.touches[0].clientX;},{passive:true});
+    st.addEventListener("touchend",e=>{if(x0===null)return;const dx=e.changedTouches[0].clientX-x0;if(Math.abs(dx)>40){go(k+(dx<0?1:-1));reset();}x0=null;});
+    go(0); reset();
+  })();
+</script>
+</body>
+</html>
