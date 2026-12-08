@@ -265,6 +265,13 @@ b.g{color:var(--volt)}
 .card span{color:var(--sand);font-size:15px}
 .card:hover b{color:var(--volt)}
 
+.familia{display:grid;grid-template-columns:1.4fr 1fr;gap:clamp(20px,3vw,40px);align-items:center;margin-top:28px;background:var(--bg2);border:1px solid var(--line);border-radius:18px;overflow:hidden}
+.familia .fmain{margin:0;height:100%}.familia .fmain img{width:100%;height:100%;object-fit:cover;display:block;min-height:320px}
+.familia .ftxt{padding:24px clamp(20px,3vw,36px) 24px 0}
+.familia h3{font-size:clamp(22px,2.2vw,30px);margin:4px 0 10px}
+.familia p{color:var(--sand);margin:0 0 16px}
+.fmini{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}.fmini img{width:100%;aspect-ratio:1;object-fit:cover;border-radius:10px;display:block}
+@media(max-width:820px){.familia{grid-template-columns:1fr}.familia .ftxt{padding:0 20px 22px}.familia .fmain img{min-height:0;aspect-ratio:16/10}}
 .entrevistados{margin-top:22px;padding:18px 20px;border:1px dashed rgba(46,229,157,.5);border-radius:14px;color:var(--sand)}
 .entrevistados b{color:var(--volt);font-size:22px}
 @media(max-width:820px){.cards{grid-template-columns:1fr 1fr}.cards .card:last-child{grid-column:span 2;aspect-ratio:16/11}}
@@ -277,6 +284,15 @@ b.g{color:var(--volt)}
       <figure class="card" tabindex="0"><img src="img/martin.jpg" alt="Martín “El Cana” sonriendo frente a un glaciar"><figcaption><p class="desc" data-es="El que encontraba cómo cargar donde nadie creía que se podía: planes de carga inexplicables en los lugares más remotos. Loco de la aventura y del parapente." data-en="The one who found a way to charge where no one thought it was possible: unlikely charging plans in the most remote places. Hooked on adventure and paragliding.">El que encontraba cómo cargar donde nadie creía que se podía: planes de carga inexplicables en los lugares más remotos. Loco de la aventura y del parapente.</p><small data-es="Ingeniero mecánico" data-en="Mechanical engineer">Ingeniero mecánico</small><b>Martín “El Cana”</b></figcaption></figure>
       <figure class="card" tabindex="0"><img src="img/oliver.jpg" alt="Oliver “Oli”, con una cámara en un gimbal frente al mar"><figcaption><p class="desc" data-es="El que hace posible que el mundo se entere de esta aventura. Detrás de cada plano de la serie, y arriba del kite cuando sopla." data-en="The one who makes sure the world gets to see this adventure. Behind every shot of the series, and on the kite when the wind blows.">El que hace posible que el mundo se entere de esta aventura. Detrás de cada plano de la serie, y arriba del kite cuando sopla.</p><small data-es="Director y productor" data-en="Director and producer">Director y productor</small><b>Oliver “Oli”</b></figcaption></figure>
       <figure class="card" tabindex="0"><img src="img/tuti.jpg" alt="María Jesús “Tuti” en la nieve de Alaska"><figcaption><p class="desc" data-es="La que le dio al viaje un propósito más profundo: lleva toda la narrativa ambiental de la serie, con años de experiencia en sostenibilidad a nivel mundial. También vuela con el kite." data-en="The one who gave the journey a deeper purpose: she carries the series' environmental narrative, backed by years of global sustainability work. She kitesurfs too.">La que le dio al viaje un propósito más profundo: lleva toda la narrativa ambiental de la serie, con años de experiencia en sostenibilidad a nivel mundial. También vuela con el kite.</p><small data-es="Consultora ambiental" data-en="Environmental consultant">Consultora ambiental</small><b>María Jesús “Tuti”</b></figcaption></figure>
+    </div>
+    <div class="familia">
+      <figure class="fmain"><img src="img/familia-01.jpg" alt="Martín, Ana y los chicos adentro del Tesla" loading="lazy"></figure>
+      <div class="ftxt">
+        <p class="kicker" data-es="También en la ruta" data-en="Also on the road">También en la ruta</p>
+        <h3 data-es="La familia de Martín se sumó al viaje" data-en="Martín's family joined the trip">La familia de Martín se sumó al viaje</h3>
+        <p data-es="Ana y los chicos, bebés de 8 meses, 1 año y medio y 1 año y 8 meses, viajaron con nosotros en grandes partes del recorrido. Cargar un auto eléctrico con bebés a bordo es otra aventura." data-en="Ana and the kids, babies of 8 months, 18 months and 20 months, travelled with us for large parts of the route. Charging an electric car with babies on board is an adventure of its own.">Ana y los chicos, bebés de 8 meses, 1 año y medio y 1 año y 8 meses, viajaron con nosotros en grandes partes del recorrido. Cargar un auto eléctrico con bebés a bordo es otra aventura.</p>
+        <div class="fmini"><img src="img/familia-02.jpg" alt="Ana y los chicos asomados a la ventana del auto" loading="lazy"><img src="img/familia-03.jpg" alt="Dos bebés abrazados en un banco" loading="lazy"><img src="img/familia-04.jpg" alt="Martín con uno de los bebés abrigado" loading="lazy"></div>
+      </div>
     </div>
     <p class="entrevistados"><b data-es="Y más de 80 personas" data-en="And more than 80 people">Y más de 80 personas</b><br><span data-es="Las que entrevistamos en el camino también son protagonistas: emprendedores, científicos, comunidades y deportistas que están cambiando el mundo hacia uno más positivo y sustentable." data-en="The people we interviewed along the way are protagonists too: entrepreneurs, scientists, communities and athletes changing the world into a more positive, sustainable place.">Las que entrevistamos en el camino también son protagonistas: emprendedores, científicos, comunidades y deportistas que están cambiando el mundo hacia uno más positivo y sustentable.</span></p>
   </div>
