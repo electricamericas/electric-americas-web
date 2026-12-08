@@ -7,7 +7,7 @@
 <meta name="claude:search" content="Landing page de una serie documental sobre un viaje en autos eléctricos de Alaska a Patagonia. Muestra el tráiler, los números del viaje, los protagonistas, la ruta, el estado de la postproducción y un formulario para pedir acceso al episodio piloto. Estilo cinematográfico oscuro con fotos de paisajes y verde eléctrico, en español e inglés.">
 <meta name="description" content="Electric Americas: tres amigos cruzan las Américas en autos eléctricos, de Alaska a Patagonia. Serie documental de 10 episodios.">
 <meta property="og:title" content="Electric Americas · De Alaska a Patagonia">
-<meta property="og:description" content="Serie documental: 34.000 km en autos eléctricos, 14 países, 86 entrevistas.">
+<meta property="og:description" content="Serie documental: 30.000 km en autos eléctricos, 14 países, 86 entrevistas.">
 <meta property="og:image" content="img/desierto.jpg">
 <link rel="icon" href="img/isotipo.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -99,16 +99,17 @@ a{color:inherit}
 
 <style>
 .stats{background:var(--bg2);border-block:1px solid var(--line)}
-.stats ul{list-style:none;margin:0 auto;padding:0;max-width:1240px;display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:24px 32px}
-.stats li{border-left:2px solid var(--volt);padding-left:14px}
-.stats b{display:block;font-size:clamp(30px,4vw,48px);font-weight:800;color:var(--volt);line-height:1}
+.stats ul{list-style:none;margin:0 auto;padding:0;max-width:1240px;display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:28px 0}
+.stats li{text-align:center;padding:0 12px;border-left:1px solid rgba(46,229,157,.35);min-width:0}
+.stats li:first-child{border-left:0}
+.stats b{display:block;font-size:clamp(28px,3.3vw,46px);font-weight:800;color:var(--volt);line-height:1;margin-bottom:8px;white-space:nowrap}
 .stats span{font-size:15px;color:var(--soft)}
-@media(max-width:900px){.stats ul{grid-template-columns:repeat(3,minmax(0,1fr))}}
-@media(max-width:520px){.stats ul{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:900px){.stats ul{grid-template-columns:repeat(3,minmax(0,1fr))}.stats li:nth-child(4){border-left:0}}
+@media(max-width:520px){.stats ul{grid-template-columns:repeat(2,minmax(0,1fr))}.stats li:nth-child(odd){border-left:0}.stats li:nth-child(4){border-left:1px solid rgba(46,229,157,.35)}}
 </style>
 <section class="band stats" aria-label="El viaje en números">
   <ul>
-    <li><b>34.000</b><span data-es="kilómetros recorridos" data-en="kilometres driven">kilómetros recorridos</span></li>
+    <li><b>30.000</b><span data-es="kilómetros recorridos" data-en="kilometres driven">kilómetros recorridos</span></li>
     <li><b>14</b><span data-es="países" data-en="countries">países</span></li>
     <li><b>402</b><span data-es="puntos de carga" data-en="charging stops">puntos de carga</span></li>
     <li><b>86</b><span data-es="entrevistas" data-en="interviews">entrevistas</span></li>
@@ -196,8 +197,8 @@ a{color:inherit}
   <div class="wrap">
     <div>
       <h2 data-es="Una aventura con propósito" data-en="An adventure with a purpose">Una aventura con propósito</h2>
-      <p data-es="Electric Americas es una serie documental de 10 episodios de unos 30 minutos. Cruzamos las Américas para demostrar que el presente ya es eléctrico: de los hielos de Alaska a la Patagonia, por desiertos, selvas y montañas, con deportes extremos y encuentros con personas que están cambiando el mundo hacia uno más positivo y sustentable." data-en="Electric Americas is a 10-episode documentary series of about 30 minutes each. We crossed the Americas to show that the present is already electric: from the ice of Alaska to Patagonia, through deserts, jungles and mountains, with extreme sports and encounters with people who are changing the world into a more positive, sustainable place.">Electric Americas es una serie documental de 10 episodios de unos 30 minutos. Cruzamos las Américas para demostrar que el presente ya es eléctrico: de los hielos de Alaska a la Patagonia, por desiertos, selvas y montañas, con deportes extremos y encuentros con personas que están cambiando el mundo hacia uno más positivo y sustentable.</p>
-      <p data-es="No es una serie sobre autos. Es sobre un estilo de vida activo, curioso y alineado con el planeta. Queremos contagiar en el buen sentido: dar el ejemplo y abrirle la cabeza a la gente para que salga a viajar, se inspire y vuelva a estar en contacto con la naturaleza." data-en="It is not a series about cars. It is about an active, curious lifestyle in tune with the planet. We want to be contagious in the best sense: to lead by example and open people's minds so they go out and travel, get inspired and reconnect with nature.">No es una serie sobre autos. Es sobre un estilo de vida activo, curioso y alineado con el planeta. Queremos contagiar en el buen sentido: dar el ejemplo y abrirle la cabeza a la gente para que salga a viajar, se inspire y vuelva a estar en contacto con la naturaleza.</p>
+      <p data-html data-es="Electric Americas es una &lt;b&gt;serie documental de 10 episodios&lt;/b&gt; de unos 30 minutos. Cruzamos las Américas para demostrar que el presente ya es eléctrico: de los hielos de Alaska a la Patagonia, por desiertos, selvas y montañas, con deportes extremos y encuentros con personas que están &lt;b&gt;cambiando el mundo hacia uno más positivo y sustentable&lt;/b&gt;." data-en="Electric Americas is a &lt;b&gt;10-episode documentary series&lt;/b&gt; of about 30 minutes each. We crossed the Americas to show that the present is already electric: from the ice of Alaska to Patagonia, through deserts, jungles and mountains, with extreme sports and encounters with people who are &lt;b&gt;changing the world into a more positive, sustainable place&lt;/b&gt;.">Electric Americas es una <b>serie documental de 10 episodios</b> de unos 30 minutos. Cruzamos las Américas para demostrar que el presente ya es eléctrico: de los hielos de Alaska a la Patagonia, por desiertos, selvas y montañas, con deportes extremos y encuentros con personas que están <b>cambiando el mundo hacia uno más positivo y sustentable</b>.</p>
+      <p data-html data-es="No es una serie sobre autos. Es sobre un estilo de vida activo, curioso y alineado con el planeta. &lt;b&gt;Queremos contagiar en el buen sentido&lt;/b&gt;: dar el ejemplo y abrirle la cabeza a la gente para que salga a viajar, se inspire y &lt;b&gt;vuelva a estar en contacto con la naturaleza&lt;/b&gt;." data-en="It is not a series about cars. It is about an active, curious lifestyle in tune with the planet. &lt;b&gt;We want to be contagious in the best sense&lt;/b&gt;: to lead by example and open people's minds so they go out and travel, get inspired and &lt;b&gt;reconnect with nature&lt;/b&gt;.">No es una serie sobre autos. Es sobre un estilo de vida activo, curioso y alineado con el planeta. <b>Queremos contagiar en el buen sentido</b>: dar el ejemplo y abrirle la cabeza a la gente para que salga a viajar, se inspire y <b>vuelva a estar en contacto con la naturaleza</b>.</p>
       <blockquote class="logline"><span data-es="No podemos cuidar lo que no conocemos." data-en="We can't protect what we don't know.">No podemos cuidar lo que no conocemos.</span></blockquote>
       <p data-es="Por eso la serie da a conocer todas las Américas y busca generar una conciencia sana del planeta y de nuestra relación con los elementos." data-en="That is why the series reveals the whole of the Americas and seeks to build a healthy awareness of the planet and of our relationship with the elements.">Por eso la serie da a conocer todas las Américas y busca generar una conciencia sana del planeta y de nuestra relación con los elementos.</p>
       <ul class="tags">
@@ -278,6 +279,17 @@ a{color:inherit}
 .pin{position:absolute;width:30px;height:30px;margin:-15px 0 0 -15px;border-radius:50%;border:0;background:transparent;cursor:pointer;padding:0}
 .pin::after{content:"";position:absolute;inset:7px;border-radius:50%;background:#fff;box-shadow:0 0 0 0 rgba(255,255,255,.7);transition:transform .2s}
 .pin:hover::after,.pin:focus-visible::after{transform:scale(1.35)}
+.pin.sm{width:20px;height:20px;margin:-10px 0 0 -10px}
+.pin.sm::after{inset:4px}
+.pin .tip{position:absolute;left:50%;bottom:calc(100% + 6px);transform:translateX(-50%);background:#06201a;color:#fff;font:600 12px Outfit,system-ui,sans-serif;padding:4px 8px;border-radius:6px;white-space:nowrap;opacity:0;pointer-events:none;transition:opacity .15s;z-index:3}
+.pin:hover .tip,.pin:focus-visible .tip{opacity:1}
+.pin:hover{z-index:4}
+.mhint{position:absolute;left:6%;bottom:7%;max-width:34%;margin:0;color:#06201a;font:600 clamp(13px,1.2vw,16px)/1.35 Outfit,system-ui,sans-serif}
+.mhint b{display:block;font-size:clamp(18px,1.8vw,24px);font-weight:800;margin-bottom:4px}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 18px}
+.chips button{border:1px solid rgba(6,32,26,.35);background:rgba(255,255,255,.35);color:#06201a;font:600 13px Outfit,system-ui,sans-serif;border-radius:999px;padding:6px 11px;cursor:pointer}
+.chips button:hover{background:#fff}
+.chips button.on{background:#06201a;color:#fff;border-color:#06201a}
 .pin.on::after{background:#fff;box-shadow:0 0 0 5px #06201a;animation:ping 1.8s infinite}
 @keyframes ping{50%{box-shadow:0 0 0 9px #06201a}}
 .ficha{background:#06201a;color:var(--ink);border-radius:20px;padding:clamp(22px,3vw,36px);min-height:300px}
@@ -303,11 +315,12 @@ a{color:inherit}
 </style>
 <section class="band ruta" id="ruta">
   <div class="wrap">
-    <figure class="mapa" id="mapa"><img src="img/mapa.jpg" alt="Mapa de la ruta de Electric Americas de Alaska a Patagonia"></figure>
+    <figure class="mapa" id="mapa"><img src="img/mapa.jpg" alt="Mapa de la ruta de Electric Americas de Alaska a Patagonia"><p class="mhint"><b data-es="15 destinos, 1 ruta" data-en="15 stops, 1 route">15 destinos, 1 ruta</b><span data-es="Tocá un país para ver sus fotos, su historia y las personas que conocimos." data-en="Click a country to see its photos, its story and the people we met.">Tocá un país para ver sus fotos, su historia y las personas que conocimos.</span></p></figure>
     <div>
       <h2 data-es="La ruta, país por país" data-en="The route, country by country">La ruta, país por país</h2>
-      <p class="rbar"><span><b>14</b> <span data-es="países" data-en="countries">países</span></span><span><b>34.000</b> km</span><span><b>402</b> <span data-es="cargas" data-en="charges">cargas</span></span></p>
-      <p class="rhint" data-es="Tocá un punto del mapa para ver qué pasó en cada país." data-en="Tap a point on the map to see what happened in each country.">Tocá un punto del mapa para ver qué pasó en cada país.</p>
+      <p class="rbar"><span><b>14</b> <span data-es="países" data-en="countries">países</span></span><span><b>30.000</b> km</span><span><b>402</b> <span data-es="cargas" data-en="charges">cargas</span></span></p>
+      <div class="chips" id="chips"></div>
+      <p class="rhint" data-es="Tocá un punto del mapa o un país de la lista para ver qué pasó y sus fotos." data-en="Click a point on the map or a country in the list to see what happened and its photos.">Tocá un punto del mapa o un país de la lista para ver qué pasó y sus fotos.</p>
       <div class="ficha" aria-live="polite">
         <span class="n" id="r-n"></span>
         <h3 id="r-t"></h3>
@@ -351,7 +364,8 @@ a{color:inherit}
 .now .live i{width:8px;height:8px;border-radius:50%;background:#06201a;animation:blink 1.4s infinite}
 @keyframes blink{50%{opacity:.2}}
 .now h2{font-size:clamp(30px,4.4vw,56px);margin:0}
-.now p{grid-column:2;margin:0;color:var(--sand);font-size:clamp(16px,1.6vw,19px);max-width:60ch}
+.now p{grid-column:2;margin:0;color:var(--sand);font-size:15px;font-weight:700;max-width:70ch}
+.now p.look{color:var(--volt);margin-top:-8px}
 .tl{list-style:none;margin:48px 0 0;padding:0;display:grid;grid-template-columns:repeat(8,minmax(0,1fr));position:relative}
 .tl::before,.tl::after{content:"";position:absolute;top:17px;left:6.25%;height:3px;border-radius:2px}
 .tl::before{right:6.25%;background:rgba(255,255,255,.12)}
@@ -364,7 +378,7 @@ a{color:inherit}
 .tl span{display:block;font-size:14px;color:var(--soft);margin-top:4px}
 .tl .cur b{color:var(--volt)}
 @media(max-width:900px){
-.now{grid-template-columns:1fr}.now p{grid-column:1}
+.now{grid-template-columns:1fr}.now p{grid-column:1}.now p.look{margin-top:0}
 .tl{grid-template-columns:1fr;gap:18px;margin-top:36px}
 .tl::before,.tl::after{top:18px;left:17px;width:3px;right:auto}
 .tl::before{bottom:18px;height:auto}
@@ -379,6 +393,7 @@ a{color:inherit}
       <span class="live"><i></i><span data-es="Ahora" data-en="Now">Ahora</span></span>
       <h2 data-es="Etapa de distribución" data-en="Distribution stage">Etapa de distribución</h2>
       <p data-es="El viaje está terminado y la serie está en postproducción. Hoy estamos cerrando acuerdos con compradores del contenido y conversando con posibles partners para el estreno de marzo de 2027." data-en="The journey is complete and the series is in post-production. We are now closing deals with content buyers and talking with potential partners ahead of the March 2027 premiere.">El viaje está terminado y la serie está en postproducción. Hoy estamos cerrando acuerdos con compradores del contenido y conversando con posibles partners para el estreno de marzo de 2027.</p>
+      <p class="look" data-es="Buscamos partners, compradores de contenido y distribuidores." data-en="We are looking for potential partners, content buyers and distributors.">Buscamos partners, compradores de contenido y distribuidores.</p>
     </div>
     <ol class="tl" aria-label="Línea de tiempo del proyecto">
       <li><span class="dot">✓</span><b data-es="La idea loca" data-en="The crazy idea">La idea loca</b><span data-es="Unir las Américas en eléctrico" data-en="Linking the Americas, electric">Unir las Américas en eléctrico</span></li>
@@ -405,6 +420,8 @@ a{color:inherit}
 .pplay{position:absolute;left:50%;top:45%;transform:translate(-50%,-50%);width:72px;height:72px;border-radius:50%;background:var(--volt);display:grid;place-items:center;z-index:1;padding-left:4px}
 .plabel{position:absolute;left:18px;bottom:14px;z-index:1;text-align:left;color:#fff;display:grid}
 .plabel b{font-size:18px}.plabel span{font-size:14px;color:var(--sand)}
+.pbtns{display:flex;flex-wrap:wrap;gap:10px;margin:14px 0 6px}
+.pnote{font-size:14px;color:var(--soft)!important;margin:4px 0 14px}
 form.flash{box-shadow:0 0 0 3px var(--volt)}
 .bar{height:12px;border-radius:6px;background:rgba(255,255,255,.1);overflow:hidden;margin:22px 0 8px}
 .bar i{display:block;height:100%;width:75%;background:linear-gradient(90deg,#2ee59d,#11aaff)}
@@ -420,11 +437,13 @@ textarea{min-height:96px;resize:vertical}
     <div>
       <span class="badge" data-es="El piloto ya está listo" data-en="The pilot is ready">El piloto ya está listo</span>
       <h2 data-es="Mirá el primer episodio terminado" data-en="Watch the finished first episode">Mirá el primer episodio terminado</h2>
-      <button type="button" class="pthumb" id="pthumb" aria-label="Pedir acceso al piloto">
+      <button type="button" class="pthumb" id="pthumb" aria-label="Ver el piloto en Vimeo y pedir la contraseña">
         <img src="https://i.vimeocdn.com/video/1981281813-a021e89d3ef8d39c8d6dbb2321346a010a1e23e7760ed6bb251d4a7d6e83e0ad-d_1280x720" alt="Piloto: Axiomas de la aventura" onerror="this.onerror=null;this.src='img/oso.jpg'">
         <span class="pplay"><svg width="22" height="24" viewBox="0 0 22 24"><path d="M0 0l22 12L0 24z" fill="#06201a"/></svg></span>
         <span class="plabel"><b data-es="Episodio 1 · Axiomas de la aventura" data-en="Episode 1 · Axioms of Adventure">Episodio 1 · Axiomas de la aventura</b><span data-es="32 min · con contraseña" data-en="32 min · password protected">32 min · con contraseña</span></span>
       </button>
+      <div class="pbtns"><a class="btn volt" id="p-vimeo" href="https://vimeo.com/902891142" target="_blank" rel="noopener" data-es="Ver el episodio en Vimeo" data-en="Watch the episode on Vimeo">Ver el episodio en Vimeo</a><button type="button" class="btn" id="p-pass" data-es="Pedir la contraseña" data-en="Request the password">Pedir la contraseña</button></div>
+      <p class="pnote" data-es="El video está protegido: abrilo en Vimeo y, si todavía no tenés la contraseña, pedila con el formulario." data-en="The video is password protected: open it on Vimeo and, if you don't have the password yet, request it with the form.">El video está protegido: abrilo en Vimeo y, si todavía no tenés la contraseña, pedila con el formulario.</p>
       <p data-es="El episodio piloto, Axiomas de la aventura, está terminado con color y sonido final, en español y con subtítulos en inglés. Lo compartimos con canales, distribuidores y partners: pedí acceso y te enviamos la contraseña." data-en="The pilot episode, Axioms of Adventure, is finished with final colour and sound, in Spanish with English subtitles. We share it with channels, distributors and partners: request access and we will send you the password.">El episodio piloto, Axiomas de la aventura, está terminado con color y sonido final, en español y con subtítulos en inglés. Lo compartimos con canales, distribuidores y partners: pedí acceso y te enviamos la contraseña.</p>
       <p><b style="color:var(--ink)" data-es="La serie completa estará lista en marzo de 2027." data-en="The full series will be ready in March 2027.">La serie completa estará lista en marzo de 2027.</b></p>
     </div>
@@ -517,7 +536,7 @@ footer a{color:var(--ink)}
   const setLang = (l) => {
     lang = l;
     document.documentElement.lang = l;
-    document.querySelectorAll("[data-" + l + "]").forEach((el) => { el.textContent = el.dataset[l]; });
+    document.querySelectorAll("[data-" + l + "]").forEach((el) => { if (el.hasAttribute("data-html")) el.innerHTML = el.dataset[l]; else el.textContent = el.dataset[l]; });
     document.querySelectorAll(".lang button").forEach((b) => b.setAttribute("aria-pressed", String(b.dataset.lang === l)));
     try { localStorage.setItem("ea-lang", l); } catch (e) {}
     if (window.__showR) window.__showR();
@@ -543,14 +562,16 @@ footer a{color:var(--ink)}
     ["peru", 68.3, 66.2, "Perú", "Peru", "La selva alta de Oxapampa y el cruce de los Andes, donde casi nos quedamos sin oxígeno y sin batería en plena subida.", "The high jungle of Oxapampa and the crossing of the Andes, where we nearly ran out of oxygen and battery on the climb."],
     ["chile", 71.0, 73.9, "Chile", "Chile", "Las minas de litio por dentro: las empresas, el mineral y las comunidades que viven alrededor. Después, Punta de Lobos, proyectos de ONG y surf de nivel mundial.", "Inside the lithium mines: the companies, the mineral and the communities living around them. Then Punta de Lobos, NGO projects and world-class surf."],
     ["argentina", 72.5, 79.8, "Argentina", "Argentina", "La recta final: bodegas, emprendedores y montañas y paisajes que no creíamos reales.", "The final stretch: wineries, entrepreneurs, and mountains and landscapes we didn't believe were real."],
-    ["patagonia", 74.2, 91.4, "Patagonia · Ushuaia", "Patagonia · Ushuaia", "Ushuaia: llegar literalmente al fin del mundo y cumplir el objetivo, después de 34.000 kilómetros eléctricos.", "Ushuaia: literally reaching the end of the world and achieving the goal, after 34,000 electric kilometres."]
+    ["patagonia", 74.2, 91.4, "Patagonia · Ushuaia", "Patagonia · Ushuaia", "Ushuaia: llegar literalmente al fin del mundo y cumplir el objetivo, después de 30.000 kilómetros eléctricos.", "Ushuaia: literally reaching the end of the world and achieving the goal, after 30,000 electric kilometres."]
   ];
   const mapa = document.getElementById("mapa");
   let ri = 0;
   RUTA.forEach((r, i) => {
     const b = document.createElement("button");
-    b.type = "button"; b.className = "pin"; b.style.left = r[1] + "%"; b.style.top = r[2] + "%";
+    b.type = "button"; b.className = "pin" + (["guatemala","elsalvador","nicaragua","costarica","panama","mexico","colombia"].includes(r[0]) ? " sm" : ""); b.style.left = r[1] + "%"; b.style.top = r[2] + "%";
     b.setAttribute("aria-label", r[3]);
+    const tp = document.createElement("span"); tp.className = "tip"; tp.textContent = r[3]; b.appendChild(tp);
+    const c = document.createElement("button"); c.type = "button"; c.textContent = r[3]; c.dataset.es = r[3]; c.dataset.en = r[4]; c.addEventListener("click", () => showR(i)); document.getElementById("chips").appendChild(c);
     b.addEventListener("click", () => showR(i));
     mapa.appendChild(b);
   });
@@ -574,7 +595,8 @@ footer a{color:var(--ink)}
     const hl=document.getElementById("r-hl"); hl.innerHTML="";
     (HL[r[0]]||[]).slice(0,5).forEach((k,j,arr)=>{const b=document.createElement("button");b.type="button";b.style.backgroundImage="url(img/"+k+".jpg)";b.setAttribute("aria-label",(en?"Photo ":"Foto ")+(j+1));b.onclick=()=>openLB(HL[r[0]],j,en?r[4]:r[3]);hl.appendChild(b);});
     const tot=(HL[r[0]]||[]).length; if(tot>5){const m=document.createElement("button");m.type="button";m.className="more";m.textContent="+"+(tot-5);m.onclick=()=>openLB(HL[r[0]],5,en?r[4]:r[3]);hl.appendChild(m);}
-    mapa.querySelectorAll(".pin").forEach((p, k) => p.classList.toggle("on", k === ri));
+    mapa.querySelectorAll(".pin").forEach((p, k) => { p.classList.toggle("on", k === ri); p.querySelector(".tip").textContent = en ? RUTA[k][4] : RUTA[k][3]; });
+    document.querySelectorAll("#chips button").forEach((c, k) => { c.classList.toggle("on", k === ri); c.textContent = en ? RUTA[k][4] : RUTA[k][3]; });
   };
   window.__showR = () => showR(ri);
   document.getElementById("r-prev").addEventListener("click", () => showR(ri - 1));
@@ -617,12 +639,14 @@ footer a{color:var(--ink)}
   document.addEventListener("keydown", (e) => { if (e.key === "Escape") close(); });
 
 
-  document.getElementById("pthumb").addEventListener("click", () => {
+  const askPass = () => {
     const f = document.getElementById("pedido");
     f.scrollIntoView({ behavior: "smooth", block: "center" });
     f.classList.add("flash"); setTimeout(() => f.classList.remove("flash"), 1600);
     setTimeout(() => document.getElementById("f-nombre").focus({ preventScroll: true }), 500);
-  });
+  };
+  document.getElementById("pthumb").addEventListener("click", () => { window.open("https://vimeo.com/902891142", "_blank", "noopener"); askPass(); });
+  document.getElementById("p-pass").addEventListener("click", askPass);
   document.getElementById("pedido").addEventListener("submit", (e) => {
     e.preventDefault();
     const nombre = document.getElementById("f-nombre").value.trim();
